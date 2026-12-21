@@ -73,9 +73,15 @@ def workday(co):
     api = f"{host}/wday/cxs/{co['tenant']}/{co['site']}/jobs"
     out, offset = [], 0
     while offset < 100:
-        r = requests.post(api, headers={**UA, "Content-Type": "application/json"}, timeout=TIMEOUT,
-                          json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"})
+        for attempt in range(4):
+            r = requests.post(api, headers={**UA, "Content-Type": "application/json", "Accept": "application/json"}, timeout=TIMEOUT,
+                              json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"})
+            if r.status_code == 429:
+                time.sleep(4 * (attempt + 1))
+                continue
+            break
         r.raise_for_status()
+        time.sleep(1.2)
         posts = r.json().get("jobPostings", [])
         if not posts:
             break
@@ -107,6 +113,24 @@ def adzuna(cfg):
                 out.append(Job("adzuna-" + country, str(j["id"]), (j.get("company") or {}).get("display_name", ""),
                                j.get("title", ""), (j.get("location") or {}).get("display_name", "") + (", USA" if country == "us" else ""),
                                j.get("redirect_url", ""), j.get("created", ""), j.get("description", "") or ""))
+    # Company-name queries for automotive and partner brands: US only, a rotating slice per run to stay inside the free quota
+    names = cfg.get("adzuna_company_names") or []
+    if names:
+        per = 8
+        hour = int(time.time() // 3600)
+        start = (hour * per) % max(len(names), 1)
+        batch = (names + names)[start:start + per]
+        for nm in batch:
+            try:
+                d = _get("https://api.adzuna.com/v1/api/jobs/us/search/1",
+                         params={"app_id": app_id, "app_key": app_key, "what": "intern", "company": nm, "results_per_page": 30,
+                                 "sort_by": "date", "max_days_old": 14, "content-type": "application/json"}).json()
+            except Exception:
+                continue
+            for j in d.get("results", []):
+                out.append(Job("adzuna-us", str(j["id"]), (j.get("company") or {}).get("display_name", ""),
+                               j.get("title", ""), (j.get("location") or {}).get("display_name", "") + ", USA",
+                               j.get("redirect_url", ""), j.get("created", ""), j.get("description", "") or ""))
     return out
 
 
@@ -123,11 +147,18 @@ def muse(cfg):
     return out
 
 
-SIMPLIFY_URL = "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/.github/scripts/listings.json"
+SIMPLIFY_URLS = ["https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"]
 
 
 def simplify(cfg):
-    d = _get(SIMPLIFY_URL).json()
+    d, err = [], None
+    for u in SIMPLIFY_URLS:
+        try:
+            d += _get(u).json()
+        except Exception as e:  # keep going; health report shows it
+            err = e
+    if not d and err:
+        raise err
     out = []
     for x in d:
         if not (x.get("active") and x.get("is_visible", True)):
