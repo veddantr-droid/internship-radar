@@ -1,0 +1,71 @@
+# ---- Internship Radar settings (edit freely) ----
+alert_threshold: 25          # only alert (push + email) when score >= this
+max_push_per_run: 5          # extra jobs are bundled into one summary push
+keep_rows: 4000              # newest rows kept in data/jobs.csv
+
+# Roles you want (CPT-friendly for a CS major first)
+role_groups:
+  tech_sales:
+    cpt_fit: 3
+    interest_bonus: 6
+    patterns: ["sales engineer", "solutions? engineer", "technical sales", "sales development", "business development",
+               "\\bsdr\\b", "\\bbdr\\b", "customer success", "revenue operations", "sales operations", "sales analyst",
+               "account (executive|manager|development)", "inside sales", "partner(ship)?s?", "channel (sales|partner|manager)"]
+  analytics:
+    cpt_fit: 3
+    interest_bonus: 0
+    patterns: ["marketing analytics", "data analy", "business analy", "business intelligence", "market research",
+               "consumer research", "customer (insights?|analytics)", "sales analytics", "commercial analytics",
+               "revenue analytics", "insights? analyst", "marketing (science|insights?|intelligence)"]
+  product_marketing:
+    cpt_fit: 3
+    interest_bonus: 6
+    patterns: ["product marketing", "go.to.market", "\\bgtm\\b", "growth", "marketing operations", "martech",
+               "demand gen", "lifecycle marketing", "performance marketing"]
+  general_marketing_sales:
+    cpt_fit: 1
+    interest_bonus: 8
+    patterns: ["marketing", "brand", "communications", "social media", "content", "\\bseo\\b", "campaign", "\\bsales\\b"]
+
+# Always dropped, even if a strong pattern matches
+hard_exclude: ["accounting", "audit", "\\btax\\b", "legal", "attorney", "nurse", "clinical", "pharmac", "technician",
+               "warehouse", "mechanic", "cashier", "integration engineer", "materials", "solution engineer", "engineer co-?op"]
+
+# Titles to drop unless they ALSO match a strong role pattern above
+exclude_title: ["software engineer", "\\bswe\\b", "firmware", "mechanical", "electrical", "hardware", "manufacturing",
+                "quality engineer", "machine learning engineer", "backend", "frontend", "devops", "research scientist",
+                "\\bphd\\b", "graduate", "\\bmba\\b", "master'?s", "data engineer", "data scien", "quant", "product manage",
+                "\\badas\\b", "financial analytics", "accounting", "\\bai\\b", "autonomous", "software", "nurse", "accounting", "audit", "\\btax\\b", "legal", "attorney", "technician", "warehouse",
+                "mechanic", "cashier", "pharmac", "clinical", "lab "]
+strong_override: ["\\bsales\\b", "customer success", "sales engineer", "solutions? engineer", "technical sales", "marketing", "sales analyst", "business development"]
+
+# Drop postings that clearly cannot work for an F-1 student
+drop_description: ["u\\.?s\\.? citizen(ship)? (is )?(required|only)", "security clearance", "\\bitar\\b", "export control",
+                   "must be a u\\.?s\\.? person", "eligible for (a )?(secret|top secret)"]
+flag_description: ["no sponsorship", "not (offer|provide) (visa )?sponsorship", "unable to sponsor", "will not sponsor"]
+
+# Terms: you are available May-Dec 2027
+drop_terms: ["summer 2026", "fall 2026", "winter 2026", "spring 2026", "spring 2027", "winter 2027", "summer 2028", "2028"]
+prefer_terms: ["summer 2027", "fall 2027"]
+
+# Aggregator queries (Adzuna free key + The Muse, no key)
+adzuna_queries: ["sales intern", "marketing intern", "business development intern", "marketing analytics intern",
+                 "product marketing intern", "sales engineer intern", "data analyst intern marketing"]
+adzuna_max_days_old: 3
+muse_categories: ["Sales", "Marketing", "Data and Analytics", "Business & Strategy"]
+
+# How often each source group runs (minutes). GitHub runs the workflow every ~10 min.
+cadence_minutes:
+  ats: 10
+  muse: 60
+  adzuna: 60
+  simplify: 30
+
+# Regions: US scores highest, others still show up and alert. Remote/unknown locations are kept.
+regions:
+  us:     {bonus: 12, cpt: true}
+  asia:   {bonus: 5,  cpt: false}   # Singapore, Japan, Hong Kong, India, South Korea, UAE...
+  europe: {bonus: 5,  cpt: false}   # UK, Ireland, Germany, Netherlands, Switzerland, France...
+  other:  {bonus: 0,  cpt: false}
+include_regions: [us, asia, europe]  # add "other" to see every country
+adzuna_countries: [us, sg, gb, de, nl, ch, fr, in]

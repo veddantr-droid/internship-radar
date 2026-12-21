@@ -1,0 +1,110 @@
+# tier: automotive (your first choice) | goee (partners you worked with) | big (big brands)
+# ats feeds (greenhouse/lever/ashby/smartrecruiters/workday) are checked every run. Entries without one are still caught
+# through Adzuna/The Muse/Simplify by NAME, so keep the aliases accurate.
+# "verify: true" = the feed address is my best knowledge and has not been tested; the first run's health report tells you.
+
+# ---------------- AUTOMOTIVE ----------------
+- {name: BMW Group, tier: automotive, aliases: [bmw, bmw group, bmw of north america, bmw manufacturing, bmw financial services, bmw motorrad], careers: "https://www.bmwgroup.jobs/", note: "Your internship brand; ask the dealer-network contacts for referrals"}
+- {name: MINI, tier: automotive, aliases: [mini usa, mini], careers: "https://www.bmwgroup.jobs/", note: "Part of BMW Group careers site"}
+- {name: Mercedes-Benz USA, tier: automotive, aliases: [mercedes benz, mercedes benz usa, mercedes benz research development north america, mercedes benz financial services], careers: "https://www.mbusa.com/en/about-us/careers"}
+- {name: Audi of America, tier: automotive, aliases: [audi, audi of america]}
+- {name: Volkswagen Group of America, tier: automotive, aliases: [volkswagen, volkswagen group of america, vw, porsche cars north america, porsche, bentley, lamborghini, scout motors]}
+- {name: Toyota Motor North America, tier: automotive, aliases: [toyota, toyota motor north america, toyota financial services, lexus, toyota connected], careers: "https://www.toyota.com/usa/careers"}
+- {name: American Honda Motor, tier: automotive, aliases: [honda, american honda motor, american honda, acura, honda development manufacturing], careers: "https://careers.honda.com/"}
+- {name: Nissan North America, tier: automotive, aliases: [nissan, nissan north america, infiniti]}
+- {name: Hyundai Motor America, tier: automotive, aliases: [hyundai, hyundai motor america, genesis motor, kia america, kia]}
+- {name: Ford Motor Company, tier: automotive, aliases: [ford motor, ford motor company, ford credit, ford motor credit], careers: "https://corporate.ford.com/careers.html"}
+- {name: General Motors, tier: automotive, aliases: [gm, general motors, chevrolet, cadillac, gmc, buick, gm financial], ats: workday, tenant: generalmotors, wd: wd5, site: Careers_GM, verify: true, careers: "https://search-careers.gm.com/"}
+- {name: Stellantis, tier: automotive, aliases: [stellantis, jeep, ram trucks, dodge, chrysler, fca us]}
+- {name: Tesla, tier: automotive, aliases: [tesla, tesla inc], careers: "https://www.tesla.com/careers"}
+- {name: Rivian, tier: automotive, aliases: [rivian, rivian automotive], ats: workday, tenant: rivian, wd: wd1, site: careers, verify: true, careers: "https://careers.rivian.com/"}
+- {name: Lucid Motors, tier: automotive, aliases: [lucid, lucid motors, lucid group]}
+- {name: Volvo Cars, tier: automotive, aliases: [volvo cars, volvo car usa, polestar]}
+- {name: Subaru of America, tier: automotive, aliases: [subaru, subaru of america]}
+- {name: Mazda North American Operations, tier: automotive, aliases: [mazda, mazda north american operations]}
+- {name: Mitsubishi Motors NA, tier: automotive, aliases: [mitsubishi motors, mitsubishi motors north america]}
+- {name: Jaguar Land Rover NA, tier: automotive, aliases: [jaguar land rover, land rover, jaguar]}
+- {name: Harley-Davidson, tier: automotive, aliases: [harley davidson, harley davidson motor company], careers: "https://www.harley-davidson.com/us/en/about-us/careers.html"}
+- {name: Polaris, tier: automotive, aliases: [polaris, indian motorcycle]}
+- {name: Ducati / Triumph / KTM, tier: automotive, aliases: [ducati, triumph motorcycles, ktm, royal enfield]}
+- {name: Cox Automotive, tier: automotive, aliases: [cox automotive, manheim, kelley blue book, autotrader, cox enterprises], ats: workday, tenant: coxenterprises, wd: wd1, site: cox_external_careers, verify: true}
+- {name: CarMax, tier: automotive, aliases: [carmax], ats: workday, tenant: carmax, wd: wd1, site: CarMax, verify: true, careers: "https://careers.carmax.com/"}
+- {name: Carvana, tier: automotive, aliases: [carvana]}
+- {name: AutoNation, tier: automotive, aliases: [autonation]}
+- {name: Lithia Motors, tier: automotive, aliases: [lithia, lithia motors, driveway]}
+- {name: Penske Automotive Group, tier: automotive, aliases: [penske automotive, penske]}
+- {name: Sonic Automotive, tier: automotive, aliases: [sonic automotive, echopark]}
+- {name: Group 1 Automotive, tier: automotive, aliases: [group 1 automotive]}
+- {name: Bosch, tier: automotive, aliases: [bosch, robert bosch, bosch mobility]}
+- {name: Continental, tier: automotive, aliases: [continental, continental automotive]}
+- {name: Magna, tier: automotive, aliases: [magna, magna international]}
+- {name: Aptiv, tier: automotive, aliases: [aptiv]}
+- {name: BorgWarner, tier: automotive, aliases: [borgwarner]}
+- {name: ZF, tier: automotive, aliases: [zf group, zf friedrichshafen, zf north america]}
+- {name: Denso, tier: automotive, aliases: [denso, denso international america]}
+- {name: Michelin, tier: automotive, aliases: [michelin, michelin north america]}
+- {name: Goodyear, tier: automotive, aliases: [goodyear, goodyear tire]}
+- {name: Bridgestone, tier: automotive, aliases: [bridgestone, bridgestone americas]}
+- {name: Cummins, tier: automotive, aliases: [cummins]}
+- {name: Waymo, tier: automotive, aliases: [waymo]}
+- {name: John Deere, tier: automotive, aliases: [john deere, deere, deere company]}
+- {name: Caterpillar, tier: automotive, aliases: [caterpillar]}
+
+# ---------------- GOEE PARTNERS (the four you named; plus the Dutch ministry, which has no internships) ----------------
+- {name: Siemens, tier: goee, aliases: [siemens, siemens eda, siemens digital industries software, siemens healthineers, siemens energy], careers: "https://jobs.siemens.com/", note: "You worked with their teams on PCB Design Fundamentals; use that in outreach"}
+- {name: Intel, tier: goee, aliases: [intel, intel corporation], ats: workday, tenant: intel, wd: wd1, site: External, verify: true, careers: "https://jobs.intel.com/", note: "Large Arizona footprint (Chandler)"}
+- {name: ASML, tier: goee, aliases: [asml, asml us], careers: "https://www.asml.com/en/careers", note: "ISTP partner"}
+- {name: ASM International, tier: goee, aliases: [asm international, asm america, asm], careers: "https://www.asm.com/careers", note: "ISTP partner; ASM America is in Phoenix"}
+
+# ---------------- BIG BRANDS (sales and marketing friendly) ----------------
+- {name: Microsoft, tier: big, aliases: [microsoft], careers: "https://careers.microsoft.com/"}
+- {name: Google, tier: big, aliases: [google, google llc, alphabet, youtube], careers: "https://www.google.com/about/careers/applications/"}
+- {name: Amazon, tier: big, aliases: [amazon, amazon web services, aws, amazon.com services], careers: "https://www.amazon.jobs/"}
+- {name: Apple, tier: big, aliases: [apple, apple inc], careers: "https://jobs.apple.com/"}
+- {name: Meta, tier: big, aliases: [meta, meta platforms, facebook], careers: "https://www.metacareers.com/"}
+- {name: Salesforce, tier: big, aliases: [salesforce], ats: workday, tenant: salesforce, wd: wd12, site: External_Career_Site, verify: true, careers: "https://careers.salesforce.com/"}
+- {name: HubSpot, tier: big, aliases: [hubspot], ats: greenhouse, slug: hubspot, verify: true, careers: "https://www.hubspot.com/careers"}
+- {name: Adobe, tier: big, aliases: [adobe], ats: workday, tenant: adobe, wd: wd5, site: external_experienced, verify: true, careers: "https://careers.adobe.com/"}
+- {name: Oracle, tier: big, aliases: [oracle]}
+- {name: SAP, tier: big, aliases: [sap, sap america]}
+- {name: Cisco, tier: big, aliases: [cisco, cisco systems]}
+- {name: IBM, tier: big, aliases: [ibm]}
+- {name: Dell Technologies, tier: big, aliases: [dell, dell technologies], ats: workday, tenant: dell, wd: wd1, site: External, verify: true}
+- {name: HP, tier: big, aliases: [hp inc, hp, hewlett packard enterprise, hpe]}
+- {name: NVIDIA, tier: big, aliases: [nvidia], ats: workday, tenant: nvidia, wd: wd5, site: NVIDIAExternalCareerSite, verify: true}
+- {name: AMD, tier: big, aliases: [amd, advanced micro devices]}
+- {name: Qualcomm, tier: big, aliases: [qualcomm], ats: workday, tenant: qualcomm, wd: wd12, site: External, verify: true}
+- {name: Applied Materials, tier: big, aliases: [applied materials], ats: workday, tenant: amat, wd: wd1, site: External, verify: true}
+- {name: Honeywell, tier: big, aliases: [honeywell], ats: workday, tenant: honeywell, wd: wd5, site: Honeywell, verify: true, note: "Large Phoenix presence"}
+- {name: GE / GE Vernova, tier: big, aliases: [ge, ge aerospace, ge vernova, general electric]}
+- {name: 3M, tier: big, aliases: [3m]}
+- {name: Nike, tier: big, aliases: [nike, nike inc], careers: "https://jobs.nike.com/"}
+- {name: Procter & Gamble, tier: big, aliases: [procter gamble, procter and gamble, p g], careers: "https://www.pgcareers.com/"}
+- {name: Coca-Cola, tier: big, aliases: [coca cola, the coca cola company], careers: "https://careers.coca-colacompany.com/"}
+- {name: PepsiCo, tier: big, aliases: [pepsico, pepsi]}
+- {name: Unilever, tier: big, aliases: [unilever]}
+- {name: L'Oreal, tier: big, aliases: [l oreal, loreal]}
+- {name: Estee Lauder, tier: big, aliases: [estee lauder, the estee lauder companies]}
+- {name: Walt Disney, tier: big, aliases: [disney, the walt disney company, walt disney]}
+- {name: NBCUniversal, tier: big, aliases: [nbcuniversal, nbc universal, comcast]}
+- {name: Spotify, tier: big, aliases: [spotify], ats: lever, slug: spotify, verify: true}
+- {name: Netflix, tier: big, aliases: [netflix], careers: "https://jobs.netflix.com/"}
+- {name: Uber, tier: big, aliases: [uber]}
+- {name: Airbnb, tier: big, aliases: [airbnb], ats: greenhouse, slug: airbnb, verify: true}
+- {name: Stripe, tier: big, aliases: [stripe], ats: greenhouse, slug: stripe, verify: true}
+- {name: Shopify, tier: big, aliases: [shopify]}
+- {name: Walmart, tier: big, aliases: [walmart, walmart global tech], ats: workday, tenant: walmart, wd: wd5, site: WalmartExternal, verify: true}
+- {name: Mastercard, tier: big, aliases: [mastercard], ats: workday, tenant: mastercard, wd: wd1, site: CorporateCareers, verify: true}
+- {name: Visa, tier: big, aliases: [visa, visa inc]}
+- {name: American Express, tier: big, aliases: [american express, amex]}
+- {name: JPMorgan Chase, tier: big, aliases: [jpmorgan, jpmorgan chase, j p morgan]}
+- {name: Goldman Sachs, tier: big, aliases: [goldman sachs]}
+- {name: Deloitte, tier: big, aliases: [deloitte]}
+- {name: Accenture, tier: big, aliases: [accenture]}
+- {name: McKinsey, tier: big, aliases: [mckinsey, mckinsey company]}
+- {name: Datadog, tier: big, aliases: [datadog], ats: greenhouse, slug: datadog, verify: true}
+- {name: Cloudflare, tier: big, aliases: [cloudflare], ats: greenhouse, slug: cloudflare, verify: true}
+- {name: Twilio, tier: big, aliases: [twilio], ats: greenhouse, slug: twilio, verify: true}
+- {name: Okta, tier: big, aliases: [okta], ats: greenhouse, slug: okta, verify: true}
+- {name: MongoDB, tier: big, aliases: [mongodb], ats: greenhouse, slug: mongodb, verify: true}
+- {name: Palantir, tier: big, aliases: [palantir], ats: lever, slug: palantir, verify: true}
