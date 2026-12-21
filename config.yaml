@@ -50,7 +50,9 @@ prefer_terms: ["summer 2027", "fall 2027"]
 
 # Aggregator queries (Adzuna free key + The Muse, no key)
 adzuna_queries: ["sales intern", "marketing intern", "business development intern", "marketing analytics intern",
-                 "product marketing intern", "sales engineer intern", "data analyst intern marketing"]
+                 "product marketing intern", "sales engineer intern", "data analyst intern marketing",
+                 "automotive marketing intern", "automotive sales intern", "dealer network intern", "brand marketing intern", "sales operations intern", "customer success intern"]
+adzuna_company_names: [BMW Group, MINI, Mercedes-Benz USA, Audi of America, Volkswagen Group of America, Toyota Motor North America, American Honda Motor, Nissan North America, Hyundai Motor America, Ford Motor Company, General Motors, Stellantis, Tesla, Rivian, Lucid Motors, Volvo Cars, Subaru of America, Mazda North American Operations, Mitsubishi Motors NA, Jaguar Land Rover NA, Harley-Davidson, Polaris, Ducati / Triumph / KTM, Cox Automotive, CarMax, Carvana, AutoNation, Lithia Motors, Penske Automotive Group, Sonic Automotive, Group 1 Automotive, Bosch, Continental, Magna, Aptiv, BorgWarner, ZF, Denso, Michelin, Goodyear, Bridgestone, Cummins, Waymo, John Deere, Caterpillar, Siemens, Intel, ASML, ASM International]
 adzuna_max_days_old: 3
 muse_categories: ["Sales", "Marketing", "Data and Analytics", "Business & Strategy"]
 
