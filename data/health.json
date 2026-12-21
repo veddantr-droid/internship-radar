@@ -1,164 +1,164 @@
 {
  "adzuna": {
-  "at": "2026-12-21T21:42:34.886730+00:00",
+  "at": "2026-12-21T22:56:48.839253+00:00",
   "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set (free key at developer.adzuna.com)",
   "jobs": 0,
   "ok": false
  },
  "ats:Adobe": {
-  "at": "2026-12-21T22:18:23.913551+00:00",
+  "at": "2026-12-21T22:56:08.550472+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Airbnb": {
-  "at": "2026-12-21T22:18:50.549570+00:00",
+  "at": "2026-12-21T22:56:48.686950+00:00",
   "error": null,
   "jobs": 193,
   "ok": true
  },
  "ats:Applied Materials": {
-  "at": "2026-12-21T22:18:50.549531+00:00",
+  "at": "2026-12-21T22:56:48.686911+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:CarMax": {
-  "at": "2026-12-21T22:18:23.881988+00:00",
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/CarMax/jobs",
+  "at": "2026-12-21T22:56:08.550448+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/CarMax/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Cloudflare": {
-  "at": "2026-12-21T22:19:04.147354+00:00",
+  "at": "2026-12-21T22:56:48.839200+00:00",
   "error": null,
   "jobs": 556,
   "ok": true
  },
  "ats:Cox Automotive": {
-  "at": "2026-12-21T22:18:23.881982+00:00",
-  "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://coxenterprises.wd1.myworkdayjobs.com/wday/cxs/coxenterprises/cox_external_careers/jobs",
+  "at": "2026-12-21T22:56:08.550440+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://coxenterprises.wd1.myworkdayjobs.com/wday/cxs/coxenterprises/cox_external_careers/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Datadog": {
-  "at": "2026-12-21T22:19:04.147343+00:00",
+  "at": "2026-12-21T22:56:48.839188+00:00",
   "error": null,
   "jobs": 393,
   "ok": true
  },
  "ats:Dell Technologies": {
-  "at": "2026-12-21T22:18:30.189616+00:00",
+  "at": "2026-12-21T22:56:14.827165+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:General Motors": {
-  "at": "2026-12-21T22:18:23.881939+00:00",
+  "at": "2026-12-21T22:56:08.448185+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Honeywell": {
-  "at": "2026-12-21T22:18:50.549559+00:00",
+  "at": "2026-12-21T22:56:48.686935+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://honeywell.wd5.myworkdayjobs.com/wday/cxs/honeywell/Honeywell/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:HubSpot": {
-  "at": "2026-12-21T22:18:23.913545+00:00",
+  "at": "2026-12-21T22:56:08.550467+00:00",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/hubspot/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Intel": {
-  "at": "2026-12-21T22:18:23.913516+00:00",
+  "at": "2026-12-21T22:56:08.550454+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Mastercard": {
-  "at": "2026-12-21T22:19:04.147311+00:00",
+  "at": "2026-12-21T22:56:48.839175+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:MongoDB": {
-  "at": "2026-12-21T22:19:04.147381+00:00",
+  "at": "2026-12-21T22:56:48.839227+00:00",
   "error": null,
   "jobs": 449,
   "ok": true
  },
  "ats:NVIDIA": {
-  "at": "2026-12-21T22:18:33.009067+00:00",
+  "at": "2026-12-21T22:56:17.471031+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Okta": {
-  "at": "2026-12-21T22:19:04.147372+00:00",
+  "at": "2026-12-21T22:56:48.839218+00:00",
   "error": null,
   "jobs": 337,
   "ok": true
  },
  "ats:Palantir": {
-  "at": "2026-12-21T22:19:04.147394+00:00",
+  "at": "2026-12-21T22:56:48.839239+00:00",
   "error": null,
   "jobs": 315,
   "ok": true
  },
  "ats:Qualcomm": {
-  "at": "2026-12-21T22:18:33.009097+00:00",
+  "at": "2026-12-21T22:56:17.471055+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Rivian": {
-  "at": "2026-12-21T22:18:23.881974+00:00",
-  "error": "HTTPError: 401 Client Error: Unauthorized for url: https://rivian.wd1.myworkdayjobs.com/wday/cxs/rivian/careers/jobs",
+  "at": "2026-12-21T22:56:08.550421+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rivian.wd1.myworkdayjobs.com/wday/cxs/rivian/careers/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Salesforce": {
-  "at": "2026-12-21T22:18:23.913539+00:00",
+  "at": "2026-12-21T22:56:08.550460+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
  },
  "ats:Spotify": {
-  "at": "2026-12-21T22:18:50.549565+00:00",
+  "at": "2026-12-21T22:56:48.686943+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Stripe": {
-  "at": "2026-12-21T22:18:50.549579+00:00",
+  "at": "2026-12-21T22:56:48.686960+00:00",
   "error": null,
   "jobs": 733,
   "ok": true
  },
  "ats:Twilio": {
-  "at": "2026-12-21T22:19:04.147366+00:00",
+  "at": "2026-12-21T22:56:48.839211+00:00",
   "error": null,
-  "jobs": 106,
+  "jobs": 108,
   "ok": true
  },
  "ats:Walmart": {
-  "at": "2026-12-21T22:18:50.549589+00:00",
+  "at": "2026-12-21T22:56:48.799600+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs",
   "jobs": 0,
   "ok": false
  },
  "muse": {
-  "at": "2026-12-21T21:42:34.886692+00:00",
+  "at": "2026-12-21T22:56:48.839247+00:00",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?category=Sales&level=Internship&page=0&descending=true",
   "jobs": 0,
   "ok": false
  },
  "simplify": {
-  "at": "2026-12-21T22:19:04.147402+00:00",
+  "at": "2026-12-21T22:56:48.839259+00:00",
   "error": null,
-  "jobs": 5114,
+  "jobs": 5105,
   "ok": true
  }
 }
