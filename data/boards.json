@@ -4,9 +4,28 @@
   "ok": false,
   "tier": "big"
  },
+ "ASML": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "Activision Blizzard": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "Adobe": {
   "checked": 1797962883.6760995,
   "ok": false,
+  "tier": "big"
+ },
+ "Affirm": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 211,
+  "ok": true,
+  "slug": "affirm",
   "tier": "big"
  },
  "Airbnb": {
@@ -14,9 +33,32 @@
   "ok": false,
   "tier": "big"
  },
+ "Airtable": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 11,
+  "ok": true,
+  "slug": "airtable",
+  "tier": "big"
+ },
  "Amazon": {
   "checked": 1797962883.6760995,
   "ok": false,
+  "tier": "big"
+ },
+ "Anduril": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "Anthropic": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 730,
+  "ok": true,
+  "slug": "anthropic",
   "tier": "big"
  },
  "Apple": {
@@ -29,10 +71,24 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Applied Materials": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "Aptiv": {
   "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
+ },
+ "Asana": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 114,
+  "ok": true,
+  "slug": "asana",
+  "tier": "big"
  },
  "Atlassian": {
   "checked": 1797962883.6760995,
@@ -54,6 +110,11 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Autodesk": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "Autoliv": {
   "checked": 1797960482.3919067,
   "ok": false,
@@ -72,11 +133,16 @@
  "Bird": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797960482.3919067,
+  "fetched": 1797965722.0907116,
   "jobs": 1,
   "ok": true,
   "slug": "bird",
   "tier": "automotive"
+ },
+ "Blue Origin": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
  },
  "BorgWarner": {
   "checked": 1797960482.3919067,
@@ -93,6 +159,15 @@
   "ok": false,
   "tier": "big"
  },
+ "Brex": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 282,
+  "ok": true,
+  "slug": "brex",
+  "tier": "big"
+ },
  "Bridgestone": {
   "checked": 1797960482.3919067,
   "ok": false,
@@ -103,10 +178,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Canva": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "CarGurus": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797960482.3919067,
+  "fetched": 1797965722.0907116,
   "jobs": 43,
   "ok": true,
   "slug": "cargurus",
@@ -125,8 +205,8 @@
  "Carvana": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797960482.3919067,
-  "jobs": 1481,
+  "fetched": 1797965722.0907116,
+  "jobs": 1479,
   "ok": true,
   "slug": "carvana",
   "tier": "automotive"
@@ -141,9 +221,32 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Chime": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 78,
+  "ok": true,
+  "slug": "chime",
+  "tier": "big"
+ },
  "Cisco": {
   "checked": 1797962883.6760995,
   "ok": false,
+  "tier": "big"
+ },
+ "Cloudflare": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "Coinbase": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 220,
+  "ok": true,
+  "slug": "coinbase",
   "tier": "big"
  },
  "Continental": {
@@ -178,6 +281,16 @@
   "jobs": 730,
   "ok": true,
   "slug": "databricks",
+  "tier": "big"
+ },
+ "Datadog": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "Deel": {
+  "checked": 1797965722.0907116,
+  "ok": false,
   "tier": "big"
  },
  "Dell": {
@@ -222,6 +335,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Duolingo": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 61,
+  "ok": true,
+  "slug": "duolingo",
+  "tier": "big"
+ },
  "EVgo": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -232,10 +354,33 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Electronic Arts": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "Enterprise Mobility": {
   "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
+ },
+ "Epic Games": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 105,
+  "ok": true,
+  "slug": "epicgames",
+  "tier": "big"
+ },
+ "Figma": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 152,
+  "ok": true,
+  "slug": "figma",
+  "tier": "big"
  },
  "Fisker": {
   "checked": 1797959468.0016336,
@@ -260,7 +405,7 @@
  "Geotab": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 59,
   "ok": true,
   "slug": "geotab",
@@ -279,6 +424,20 @@
  "Google": {
   "checked": 1797962883.6760995,
   "ok": false,
+  "tier": "big"
+ },
+ "Grammarly": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "Gusto": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 84,
+  "ok": true,
+  "slug": "gusto",
   "tier": "big"
  },
  "HP": {
@@ -334,6 +493,11 @@
   "ok": false,
   "tier": "big"
  },
+ "Intuit": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "John Deere": {
   "checked": 1797960482.3919067,
   "ok": false,
@@ -344,10 +508,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Klarna": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "Kodiak Robotics": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 49,
   "ok": true,
   "slug": "kodiak",
@@ -396,7 +565,7 @@
  "Lyft": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797960482.3919067,
+  "fetched": 1797965722.0907116,
   "jobs": 159,
   "ok": true,
   "slug": "lyft",
@@ -437,10 +606,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "MongoDB": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "Motional": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 71,
   "ok": true,
   "slug": "motional",
@@ -449,7 +623,7 @@
  "Motive": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 5,
   "ok": true,
   "slug": "motive",
@@ -475,14 +649,37 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Notion": {
+  "ats": "ashby",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 176,
+  "ok": true,
+  "slug": "notion",
+  "tier": "big"
+ },
  "Nuro": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 95,
   "ok": true,
   "slug": "nuro",
   "tier": "automotive"
+ },
+ "Okta": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "OpenAI": {
+  "ats": "ashby",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 892,
+  "ok": true,
+  "slug": "openai",
+  "tier": "big"
  },
  "Oracle": {
   "checked": 1797962883.6760995,
@@ -504,6 +701,11 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Palantir": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "PayPal": {
   "checked": 1797962883.6760995,
   "ok": false,
@@ -514,6 +716,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Perplexity": {
+  "ats": "ashby",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 150,
+  "ok": true,
+  "slug": "perplexity",
+  "tier": "big"
+ },
  "Pinterest": {
   "ats": "greenhouse",
   "checked": 1797962883.6760995,
@@ -521,6 +732,15 @@
   "jobs": 125,
   "ok": true,
   "slug": "pinterest",
+  "tier": "big"
+ },
+ "Plaid": {
+  "ats": "ashby",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 127,
+  "ok": true,
+  "slug": "plaid",
   "tier": "big"
  },
  "Plus": {
@@ -531,7 +751,7 @@
  "Polaris": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 0,
   "ok": true,
   "slug": "polaris",
@@ -557,6 +777,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Ramp": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 1,
+  "ok": true,
+  "slug": "ramp",
+  "tier": "big"
+ },
  "Reddit": {
   "ats": "greenhouse",
   "checked": 1797962883.6760995,
@@ -569,16 +798,48 @@
  "Redwood Materials": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797960482.3919067,
-  "jobs": 84,
+  "fetched": 1797965722.0907116,
+  "jobs": 86,
   "ok": true,
   "slug": "redwoodmaterials",
   "tier": "automotive"
+ },
+ "Riot Games": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 189,
+  "ok": true,
+  "slug": "riotgames",
+  "tier": "big"
+ },
+ "Rippling": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
  },
  "Rivian": {
   "checked": 1797959468.0016336,
   "ok": false,
   "tier": "automotive"
+ },
+ "Robinhood": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 217,
+  "ok": true,
+  "slug": "robinhood",
+  "tier": "big"
+ },
+ "Roblox": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 257,
+  "ok": true,
+  "slug": "roblox",
+  "tier": "big"
  },
  "SAP": {
   "checked": 1797962883.6760995,
@@ -600,24 +861,43 @@
   "ok": false,
   "tier": "big"
  },
+ "Scale AI": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 151,
+  "ok": true,
+  "slug": "scaleai",
+  "tier": "big"
+ },
  "Scout Motors": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 174,
   "ok": true,
   "slug": "scoutmotors",
   "tier": "automotive"
+ },
+ "ServiceNow": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
  },
  "Shopify": {
   "checked": 1797962883.6760995,
   "ok": false,
   "tier": "big"
  },
+ "Siemens": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "Sila": {
   "ats": "lever",
   "checked": 1797960482.3919067,
-  "fetched": 1797960482.3919067,
+  "fetched": 1797965722.0907116,
   "jobs": 192,
   "ok": true,
   "slug": "sila",
@@ -647,9 +927,27 @@
   "slug": "snowflake",
   "tier": "big"
  },
+ "SoFi": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 71,
+  "ok": true,
+  "slug": "sofi",
+  "tier": "big"
+ },
  "Sony": {
   "checked": 1797962883.6760995,
   "ok": false,
+  "tier": "big"
+ },
+ "SpaceX": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 3605,
+  "ok": true,
+  "slug": "spacex",
   "tier": "big"
  },
  "Spotify": {
@@ -685,7 +983,7 @@
  "Toyota": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
+  "fetched": 1797965722.0907116,
   "jobs": 1,
   "ok": true,
   "slug": "toyotaconnected",
@@ -710,6 +1008,20 @@
   "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
+ },
+ "Unity": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "Verkada": {
+  "ats": "greenhouse",
+  "checked": 1797965722.0907116,
+  "fetched": 1797965722.0907116,
+  "jobs": 360,
+  "ok": true,
+  "slug": "verkada",
+  "tier": "big"
  },
  "Visteon": {
   "checked": 1797960482.3919067,
@@ -741,6 +1053,11 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Workday": {
+  "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
  "ZF": {
   "checked": 1797960482.3919067,
   "ok": false,
@@ -764,8 +1081,8 @@
  "Zoox": {
   "ats": "lever",
   "checked": 1797959468.0016336,
-  "fetched": 1797959468.0016336,
-  "jobs": 281,
+  "fetched": 1797965722.0907116,
+  "jobs": 278,
   "ok": true,
   "slug": "zoox",
   "tier": "automotive"
