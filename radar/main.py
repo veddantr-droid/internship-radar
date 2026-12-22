@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 
 import yaml
 
-from . import notify, sources, store
+from . import discover, notify, sources, store
 from .filters import Evaluator
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,9 +20,11 @@ def load_yaml(path):
         return yaml.safe_load(f)
 
 
-def build_tiers(companies):
+def build_tiers(companies, brands=()):
     tiers = {}
     import re
+    for b in brands:   # famous brands first, so companies.yaml (GOEE partners etc.) wins on overlap
+        tiers[re.sub(r"[^a-z0-9]+", " ", b["name"].lower()).strip()] = b["tier"]
     for c in companies:
         for a in [c["name"]] + c.get("aliases", []):
             tiers[re.sub(r"[^a-z0-9]+", " ", a.lower()).strip()] = c["tier"]
@@ -34,9 +36,16 @@ def due(state, group, minutes, now):
     return now - last >= minutes * 60 - 30   # small tolerance for GitHub's scheduling jitter
 
 
-def collect(cfg, companies, state, now, health, only=None):
+def collect(cfg, companies, state, now, health, only=None, brands=(), boards=None):
     jobs = []
     tasks = []
+    if only in (None, "discover") and brands and boards is not None:
+        known = [c.get("slug") for c in companies if c.get("slug")]
+        def disc():
+            res, summary = discover.run(brands, boards, now, known)
+            health["discover_summary"] = {"ok": True, "jobs": len(res), "error": None, "note": summary}
+            return res
+        tasks.append(("discover", disc))
     if (only in (None, "ats")) and due(state, "ats", cfg["cadence_minutes"]["ats"], now):
         for c in companies:
             fn = sources.ATS.get(c.get("ats"))
@@ -66,18 +75,20 @@ def collect(cfg, companies, state, now, health, only=None):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-alerts", action="store_true", help="record jobs but send nothing")
-    ap.add_argument("--only", choices=["ats", "muse", "adzuna", "simplify"])
+    ap.add_argument("--only", choices=["ats", "muse", "adzuna", "simplify", "discover"])
     args = ap.parse_args(argv)
 
     cfg, companies = load_yaml(P("config.yaml")), load_yaml(P("companies.yaml"))
-    ev = Evaluator(cfg, build_tiers(companies))
+    brands = discover.load_brands(load_yaml(P("brands.yaml"))) if os.path.exists(P("brands.yaml")) else []
+    boards = store.load_json(P("data", "boards.json"), {})
+    ev = Evaluator(cfg, build_tiers(companies, brands))
     seen = store.load_json(P("data", "seen.json"), {})
     state = store.load_json(P("data", "state.json"), {})
     health = store.load_json(P("data", "health.json"), {})
     now = time.time()
     first_run = not seen
 
-    raw = collect(cfg, companies, state, now, health, args.only)
+    raw = collect(cfg, companies, state, now, health, args.only, brands, boards)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
     fresh_rows, batch_keys = [], set()
     for j in raw:
@@ -97,6 +108,7 @@ def main(argv=None):
     store.save_json(P("data", "seen.json"), seen)
     store.save_json(P("data", "state.json"), state)
     store.save_json(P("data", "health.json"), health)
+    store.save_json(P("data", "boards.json"), boards)
 
     alertable = [r for r in fresh_rows if int(r["score"]) >= cfg["alert_threshold"]]
     log = [f"fetched {len(raw)} postings, {len(fresh_rows)} new matches, {len(alertable)} above alert threshold"]
