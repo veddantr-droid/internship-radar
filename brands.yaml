@@ -1,0 +1,371 @@
+# Famous brands the bot tags and tries to find job feeds for.
+# Each run, radar/discover.py tests a batch of these against the public job-board feeds
+# (Greenhouse, Lever, Ashby) and keeps the ones that work in data/boards.json.
+# Add a brand by adding its name to the right list. Optional "Name|slug1|slug2" gives feed names to try.
+
+automotive:
+  - Ford Motor Company|ford
+  - General Motors|gm
+  - Toyota|toyota|toyotaconnected
+  - Honda|honda
+  - Nissan|nissan
+  - Hyundai|hyundai|hyundaimotoramerica
+  - Kia|kia
+  - BMW|bmw
+  - Mercedes-Benz|mercedesbenz
+  - Volkswagen|volkswagen|vw
+  - Audi|audi
+  - Porsche|porsche
+  - Volvo Cars|volvocars
+  - Polestar|polestar
+  - Scout Motors|scoutmotors
+  - Subaru|subaru
+  - Mazda|mazda
+  - Stellantis|stellantis
+  - Tesla|tesla
+  - Rivian|rivian
+  - Lucid Motors|lucidmotors|lucid
+  - Fisker|fisker
+  - Canoo|canoo
+  - Slate Auto|slateauto|slate
+  - Harley-Davidson|harleydavidson
+  - LiveWire|livewire
+  - Zero Motorcycles|zeromotorcycles
+  - Polaris|polaris
+  - Ducati|ducati
+  - Waymo|waymo
+  - Zoox|zoox
+  - Cruise|cruise|getcruise
+  - Aurora|aurora|aurorainnovation
+  - Kodiak Robotics|kodiak|kodiakrobotics
+  - Motional|motional
+  - Nuro|nuro
+  - Plus|plus|plusai
+  - Gatik|gatik
+  - Applied Intuition|appliedintuition
+  - Samsara|samsara
+  - Motive|motive|gomotive|keeptruckin
+  - Geotab|geotab
+  - ChargePoint|chargepoint
+  - EVgo|evgo
+  - Electrify America|electrifyamerica
+  - Wallbox|wallbox
+  - Turo|turo
+  - Getaround|getaround
+  - Carvana|carvana
+  - CarMax|carmax
+  - Vroom|vroom
+  - CarGurus|cargurus
+  - Cars.com|carscom|cars
+  - TrueCar|truecar
+  - Cox Automotive|coxautomotive
+  - AutoNation|autonation
+  - Lithia & Driveway|lithia|driveway
+  - Penske|penske
+  - Hertz|hertz
+  - Avis Budget Group|avisbudgetgroup|avis
+  - Enterprise Mobility|enterprise
+  - Uber|uber
+  - Lyft|lyft
+  - Bird|bird
+  - Lime|lime|limebike
+  - Bosch|bosch
+  - Continental|continental
+  - Magna|magna
+  - Aptiv|aptiv
+  - BorgWarner|borgwarner
+  - Denso|denso
+  - ZF|zf
+  - Lear|lear
+  - Visteon|visteon
+  - Autoliv|autoliv
+  - Michelin|michelin
+  - Goodyear|goodyear
+  - Bridgestone|bridgestone
+  - Cummins|cummins
+  - PACCAR|paccar
+  - Daimler Truck|daimlertruck
+  - Navistar|navistar
+  - John Deere|johndeere|deere
+  - Caterpillar|caterpillar
+  - Oshkosh|oshkosh
+  - Luminar|luminar
+  - Mobileye|mobileye
+  - QuantumScape|quantumscape
+  - Redwood Materials|redwoodmaterials
+  - Sila|sila|silanano
+  - Our Next Energy|one|ournextenergy
+
+big:
+  # tech
+  - Apple|apple
+  - Google|google
+  - Microsoft|microsoft
+  - Amazon|amazon
+  - Meta|meta
+  - Netflix|netflix
+  - NVIDIA|nvidia
+  - Salesforce|salesforce
+  - Adobe|adobe
+  - Oracle|oracle
+  - SAP|sap
+  - IBM|ibm
+  - Cisco|cisco
+  - Intel|intel
+  - AMD|amd
+  - Qualcomm|qualcomm
+  - Samsung|samsung
+  - Sony|sony
+  - LG|lg
+  - Dell|dell
+  - HP|hp
+  - Lenovo|lenovo
+  - Snowflake|snowflake|snowflakecomputing
+  - Databricks|databricks
+  - Stripe|stripe
+  - Square|square|block
+  - PayPal|paypal
+  - Shopify|shopify
+  - Airbnb|airbnb
+  - DoorDash|doordash|doordashusa
+  - Instacart|instacart
+  - Pinterest|pinterest
+  - Snap|snap|snapchat
+  - Reddit|reddit
+  - Discord|discord
+  - Spotify|spotify
+  - Dropbox|dropbox
+  - Box|box
+  - Slack|slack
+  - Zoom|zoom
+  - Atlassian|atlassian
+  - HubSpot|hubspot
+  - Zendesk|zendesk
+  - Twilio|twilio
+  - Okta|okta
+  - Cloudflare|cloudflare
+  - Datadog|datadog
+  - MongoDB|mongodb
+  - Palantir|palantir
+  - ServiceNow|servicenow
+  - Workday|workday
+  - Intuit|intuit
+  - Autodesk|autodesk
+  - Figma|figma
+  - Canva|canva
+  - Notion|notion
+  - Asana|asana
+  - Airtable|airtable
+  - Duolingo|duolingo
+  - Roblox|roblox
+  - Unity|unity|unity3d
+  - Epic Games|epicgames
+  - Riot Games|riotgames
+  - Electronic Arts|ea|electronicarts
+  - Activision Blizzard|activisionblizzard
+  - Coinbase|coinbase
+  - Robinhood|robinhood
+  - Plaid|plaid
+  - Brex|brex
+  - Ramp|ramp
+  - Chime|chime
+  - SoFi|sofi
+  - Affirm|affirm
+  - Klarna|klarna
+  - Rippling|rippling
+  - Gusto|gusto
+  - Deel|deel
+  - Grammarly|grammarly
+  - OpenAI|openai
+  - Anthropic|anthropic
+  - Scale AI|scaleai
+  - Perplexity|perplexity|perplexityai
+  - Ramp|ramp
+  - Verkada|verkada
+  - Anduril|anduril
+  - SpaceX|spacex
+  - Blue Origin|blueorigin
+  - Siemens|siemens
+  - ASML|asml
+  - Applied Materials|appliedmaterials
+  - Texas Instruments|ti|texasinstruments
+  - Micron|micron
+  - Honeywell|honeywell
+  - GE|ge|geaerospace|gevernova
+  - 3M|3m
+  - Dyson|dyson
+  - Peloton|peloton
+  - Whoop|whoop
+  - Oura|oura|ouraring
+  - Garmin|garmin
+  - GoPro|gopro
+  - Bose|bose
+  - Sonos|sonos
+  - Logitech|logitech
+  # beauty, fashion, consumer
+  - L'Oreal|loreal
+  - Estee Lauder|esteelauder
+  - Sephora|sephora
+  - Ulta Beauty|ulta|ultabeauty
+  - Glossier|glossier
+  - Fenty Beauty|fenty|fentybeauty
+  - Rare Beauty|rarebeauty
+  - e.l.f. Beauty|elf|elfbeauty|elfcosmetics
+  - Kylie Cosmetics|kyliecosmetics
+  - Coty|coty
+  - Shiseido|shiseido
+  - Unilever|unilever
+  - Procter & Gamble|pg|procterandgamble
+  - Johnson & Johnson|jnj
+  - Kenvue|kenvue
+  - Colgate-Palmolive|colgate
+  - Olaplex|olaplex
+  - The Ordinary|deciem|theordinary
+  - Drunk Elephant|drunkelephant
+  - Skims|skims
+  - Glow Recipe|glowrecipe
+  - Summer Fridays|summerfridays
+  - Hims & Hers|hims|forhims
+  - Function of Beauty|functionofbeauty
+  - Nike|nike
+  - Adidas|adidas
+  - Puma|puma
+  - Lululemon|lululemon
+  - Under Armour|underarmour
+  - New Balance|newbalance
+  - On|on|onrunning
+  - Hoka|hoka|deckers
+  - Allbirds|allbirds
+  - Gymshark|gymshark
+  - Alo Yoga|alo|aloyoga
+  - Vuori|vuori
+  - Patagonia|patagonia
+  - The North Face|thenorthface|vf
+  - Levi's|levis|levistrauss
+  - Gap|gap|gapinc
+  - Ralph Lauren|ralphlauren
+  - Tapestry|tapestry|coach
+  - Michael Kors|capri|michaelkors
+  - Warby Parker|warbyparker
+  - Away|away|awaytravel
+  - Quince|quince
+  - Everlane|everlane
+  - Reformation|reformation
+  - Rent the Runway|renttherunway
+  - Stitch Fix|stitchfix
+  - Fabletics|fabletics
+  - LVMH|lvmh
+  - Chanel|chanel
+  - Gucci|gucci|kering
+  - Hermes|hermes
+  - Tiffany & Co.|tiffany
+  - Pandora|pandora
+  # food, beverage, retail
+  - Coca-Cola|cocacola
+  - PepsiCo|pepsico
+  - Red Bull|redbull
+  - Monster Beverage|monster
+  - Celsius|celsius
+  - Liquid Death|liquiddeath
+  - Olipop|olipop
+  - Poppi|poppi|drinkpoppi
+  - Starbucks|starbucks
+  - Dutch Bros|dutchbros
+  - McDonald's|mcdonalds
+  - Chipotle|chipotle
+  - Sweetgreen|sweetgreen
+  - Taco Bell|tacobell
+  - Nestle|nestle
+  - Mondelez|mondelez
+  - Mars|mars
+  - Kraft Heinz|kraftheinz
+  - General Mills|generalmills
+  - Kellanova|kellanova|kelloggs
+  - Hershey|hershey
+  - Anheuser-Busch|anheuserbusch|abinbev
+  - Diageo|diageo
+  - Pernod Ricard|pernodricard
+  - Constellation Brands|constellationbrands
+  - Molson Coors|molsoncoors
+  - Heineken|heineken
+  - Bacardi|bacardi
+  - Walmart|walmart
+  - Target|target
+  - Costco|costco
+  - Home Depot|homedepot
+  - Lowe's|lowes
+  - Best Buy|bestbuy
+  - IKEA|ikea
+  - Wayfair|wayfair
+  - Chewy|chewy
+  - Etsy|etsy
+  - eBay|ebay
+  - Faire|faire
+  - Whatnot|whatnot
+  - Depop|depop
+  - Poshmark|poshmark
+  - StockX|stockx
+  - GOAT|goat
+  - Fanatics|fanatics
+  - Grubhub|grubhub
+  # media, sports, entertainment, travel
+  - Disney|disney
+  - Warner Bros. Discovery|warnerbros|wbd
+  - NBCUniversal|nbcuniversal
+  - Paramount|paramount
+  - Universal Music Group|umg|universalmusic
+  - Sony Music|sonymusic
+  - Live Nation|livenation
+  - Ticketmaster|ticketmaster
+  - Spotify|spotify
+  - YouTube|youtube
+  - TikTok|tiktok
+  - ByteDance|bytedance
+  - Snapchat|snap
+  - NBA|nba
+  - NFL|nfl
+  - MLB|mlb
+  - NHL|nhl
+  - MLS|mls
+  - Formula 1|formula1|f1
+  - NASCAR|nascar
+  - WWE|wwe|tko
+  - ESPN|espn
+  - DAZN|dazn
+  - Peloton|peloton
+  - Marriott|marriott
+  - Hilton|hilton
+  - Hyatt|hyatt
+  - Expedia|expedia|expediagroup
+  - Booking.com|booking|bookingcom
+  - Delta Air Lines|delta
+  - United Airlines|united
+  - American Airlines|americanairlines
+  - Southwest Airlines|southwest
+  - Emirates|emirates
+  # finance, consulting, agencies
+  - American Express|americanexpress|amex
+  - Visa|visa
+  - Mastercard|mastercard
+  - JPMorgan Chase|jpmorgan|jpmorganchase
+  - Goldman Sachs|goldmansachs
+  - Morgan Stanley|morganstanley
+  - BlackRock|blackrock
+  - Capital One|capitalone
+  - Fidelity|fidelity
+  - Charles Schwab|schwab
+  - Deloitte|deloitte
+  - PwC|pwc
+  - EY|ey
+  - KPMG|kpmg
+  - Accenture|accenture
+  - McKinsey|mckinsey
+  - Boston Consulting Group|bcg
+  - Bain|bain
+  - Ogilvy|ogilvy
+  - WPP|wpp
+  - Publicis|publicis
+  - Omnicom|omnicom
+  - Edelman|edelman
+  - R/GA|rga
+  - Wieden+Kennedy|wk|wiedenkennedy
