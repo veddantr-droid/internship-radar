@@ -4,6 +4,11 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Aptiv": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "Audi": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -14,8 +19,47 @@
   "ok": false,
   "tier": "automotive"
  },
+ "AutoNation": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Autoliv": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Avis Budget Group": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "BMW": {
   "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Bird": {
+  "ats": "greenhouse",
+  "checked": 1797960482.3919067,
+  "fetched": 1797960482.3919067,
+  "jobs": 1,
+  "ok": true,
+  "slug": "bird",
+  "tier": "automotive"
+ },
+ "BorgWarner": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Bosch": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Bridgestone": {
+  "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
  },
@@ -24,13 +68,71 @@
   "ok": false,
   "tier": "automotive"
  },
+ "CarGurus": {
+  "ats": "greenhouse",
+  "checked": 1797960482.3919067,
+  "fetched": 1797960482.3919067,
+  "jobs": 43,
+  "ok": true,
+  "slug": "cargurus",
+  "tier": "automotive"
+ },
+ "CarMax": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Cars.com": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Carvana": {
+  "ats": "greenhouse",
+  "checked": 1797960482.3919067,
+  "fetched": 1797960482.3919067,
+  "jobs": 1481,
+  "ok": true,
+  "slug": "carvana",
+  "tier": "automotive"
+ },
+ "Caterpillar": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "ChargePoint": {
   "checked": 1797959468.0016336,
   "ok": false,
   "tier": "automotive"
  },
+ "Continental": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Cox Automotive": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "Cruise": {
   "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Cummins": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Daimler Truck": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Denso": {
+  "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
  },
@@ -46,6 +148,11 @@
  },
  "Electrify America": {
   "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Enterprise Mobility": {
+  "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
  },
@@ -78,8 +185,23 @@
   "slug": "geotab",
   "tier": "automotive"
  },
+ "Getaround": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Goodyear": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "Harley-Davidson": {
   "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Hertz": {
+  "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
  },
@@ -90,6 +212,11 @@
  },
  "Hyundai": {
   "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "John Deere": {
+  "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
  },
@@ -107,6 +234,21 @@
   "slug": "kodiak",
   "tier": "automotive"
  },
+ "Lear": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Lime": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Lithia & Driveway": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "LiveWire": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -117,6 +259,25 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Luminar": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Lyft": {
+  "ats": "greenhouse",
+  "checked": 1797960482.3919067,
+  "fetched": 1797960482.3919067,
+  "jobs": 159,
+  "ok": true,
+  "slug": "lyft",
+  "tier": "automotive"
+ },
+ "Magna": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "Mazda": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -124,6 +285,16 @@
  },
  "Mercedes-Benz": {
   "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Michelin": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Mobileye": {
+  "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
  },
@@ -145,6 +316,11 @@
   "slug": "motive",
   "tier": "automotive"
  },
+ "Navistar": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "Nissan": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -157,6 +333,21 @@
   "jobs": 95,
   "ok": true,
   "slug": "nuro",
+  "tier": "automotive"
+ },
+ "Oshkosh": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "PACCAR": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Penske": {
+  "checked": 1797960482.3919067,
+  "ok": false,
   "tier": "automotive"
  },
  "Plus": {
@@ -183,6 +374,20 @@
   "ok": false,
   "tier": "automotive"
  },
+ "QuantumScape": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Redwood Materials": {
+  "ats": "greenhouse",
+  "checked": 1797960482.3919067,
+  "fetched": 1797960482.3919067,
+  "jobs": 84,
+  "ok": true,
+  "slug": "redwoodmaterials",
+  "tier": "automotive"
+ },
  "Rivian": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -200,6 +405,15 @@
   "jobs": 174,
   "ok": true,
   "slug": "scoutmotors",
+  "tier": "automotive"
+ },
+ "Sila": {
+  "ats": "lever",
+  "checked": 1797960482.3919067,
+  "fetched": 1797960482.3919067,
+  "jobs": 192,
+  "ok": true,
+  "slug": "sila",
   "tier": "automotive"
  },
  "Slate Auto": {
@@ -231,6 +445,26 @@
   "slug": "toyotaconnected",
   "tier": "automotive"
  },
+ "TrueCar": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Turo": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Uber": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Visteon": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "Volkswagen": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -241,8 +475,23 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Vroom": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Wallbox": {
+  "checked": 1797960482.3919067,
+  "ok": false,
+  "tier": "automotive"
+ },
  "Waymo": {
   "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "ZF": {
+  "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
  },
