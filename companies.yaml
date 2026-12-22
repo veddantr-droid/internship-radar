@@ -4,7 +4,7 @@
 # "verify: true" = the feed address is my best knowledge and has not been tested; the first run's health report tells you.
 
 # ---------------- AUTOMOTIVE ----------------
-- {name: BMW Group, tier: automotive, aliases: [bmw, bmw group, bmw of north america, bmw manufacturing, bmw financial services, bmw motorrad], careers: "https://www.bmwgroup.jobs/", note: "Your internship brand; ask the dealer-network contacts for referrals"}
+- {name: BMW Group, tier: automotive, aliases: [bmw, bmw group, bmw of north america, bmw manufacturing, bmw financial services, bmw motorrad, rolls royce motor cars, rolls royce motorcars, rolls royce motor cars na], careers: "https://www.bmwgroup.jobs/", note: "Your internship brand; ask the dealer-network contacts for referrals"}
 - {name: MINI, tier: automotive, aliases: [mini usa, mini], careers: "https://www.bmwgroup.jobs/", note: "Part of BMW Group careers site"}
 - {name: Mercedes-Benz USA, tier: automotive, aliases: [mercedes benz, mercedes benz usa, mercedes benz research development north america, mercedes benz financial services], careers: "https://www.mbusa.com/en/about-us/careers"}
 - {name: Audi of America, tier: automotive, aliases: [audi, audi of america]}
@@ -18,7 +18,7 @@
 - {name: Stellantis, tier: automotive, aliases: [stellantis, jeep, ram trucks, dodge, chrysler, fca us]}
 - {name: Tesla, tier: automotive, aliases: [tesla, tesla inc], careers: "https://www.tesla.com/careers"}
 - {name: Rivian, tier: automotive, aliases: [rivian, rivian automotive], ats: workday, tenant: rivian, wd: wd1, site: careers, verify: true, careers: "https://careers.rivian.com/"}
-- {name: Lucid Motors, tier: automotive, aliases: [lucid, lucid motors, lucid group]}
+- {name: Lucid Motors, tier: automotive, aliases: [lucid, lucid motors, lucid group], ats: greenhouse, slug: lucidmotors}
 - {name: Volvo Cars, tier: automotive, aliases: [volvo cars, volvo car usa, polestar]}
 - {name: Subaru of America, tier: automotive, aliases: [subaru, subaru of america]}
 - {name: Mazda North American Operations, tier: automotive, aliases: [mazda, mazda north american operations]}
@@ -46,9 +46,24 @@
 - {name: Goodyear, tier: automotive, aliases: [goodyear, goodyear tire]}
 - {name: Bridgestone, tier: automotive, aliases: [bridgestone, bridgestone americas]}
 - {name: Cummins, tier: automotive, aliases: [cummins]}
-- {name: Waymo, tier: automotive, aliases: [waymo]}
+- {name: Waymo, tier: automotive, aliases: [waymo], ats: greenhouse, slug: waymo, careers: "https://waymo.com/careers/"}
 - {name: John Deere, tier: automotive, aliases: [john deere, deere, deere company]}
 - {name: Caterpillar, tier: automotive, aliases: [caterpillar]}
+
+- {name: ChargePoint, tier: automotive, aliases: [chargepoint], ats: greenhouse, slug: chargepoint, note: "EV charging; sales and marketing roles"}
+- {name: Samsara, tier: automotive, aliases: [samsara], ats: greenhouse, slug: samsara, note: "Fleet and vehicle telematics; sales development intern roles in Phoenix and Atlanta"}
+
+- {name: PACCAR, tier: automotive, aliases: [paccar, kenworth, peterbilt, daf trucks]}
+- {name: Daimler Truck North America, tier: automotive, aliases: [daimler truck, daimler truck north america, freightliner, western star]}
+- {name: Volvo Group / Mack Trucks, tier: automotive, aliases: [volvo group, volvo group north america, mack trucks, volvo trucks]}
+- {name: Navistar / International, tier: automotive, aliases: [navistar, international motors]}
+- {name: Lear, tier: automotive, aliases: [lear, lear corporation]}
+- {name: Visteon, tier: automotive, aliases: [visteon]}
+- {name: Autoliv, tier: automotive, aliases: [autoliv]}
+- {name: Gentex, tier: automotive, aliases: [gentex]}
+- {name: Schaeffler, tier: automotive, aliases: [schaeffler]}
+- {name: Allison Transmission, tier: automotive, aliases: [allison transmission]}
+- {name: Oshkosh, tier: automotive, aliases: [oshkosh, oshkosh corporation]}
 
 # ---------------- GOEE PARTNERS (the four you named; plus the Dutch ministry, which has no internships) ----------------
 - {name: Siemens, tier: goee, aliases: [siemens, siemens eda, siemens digital industries software, siemens healthineers, siemens energy], careers: "https://jobs.siemens.com/", note: "You worked with their teams on PCB Design Fundamentals; use that in outreach"}
