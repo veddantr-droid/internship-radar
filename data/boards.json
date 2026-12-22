@@ -32,7 +32,7 @@
  "Affirm": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 211,
   "ok": true,
   "slug": "affirm",
@@ -46,10 +46,24 @@
  "Airtable": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 11,
   "ok": true,
   "slug": "airtable",
+  "tier": "big"
+ },
+ "Allbirds": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
+ "Alo Yoga": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 414,
+  "ok": true,
+  "slug": "aloyoga",
   "tier": "big"
  },
  "Amazon": {
@@ -65,8 +79,8 @@
  "Anthropic": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
-  "jobs": 730,
+  "fetched": 1797970963.9496336,
+  "jobs": 732,
   "ok": true,
   "slug": "anthropic",
   "tier": "big"
@@ -94,7 +108,7 @@
  "Asana": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 114,
   "ok": true,
   "slug": "asana",
@@ -135,6 +149,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Away": {
+  "ats": "ashby",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 14,
+  "ok": true,
+  "slug": "away",
+  "tier": "big"
+ },
  "BMW": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -143,7 +166,7 @@
  "Bird": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 1,
   "ok": true,
   "slug": "bird",
@@ -177,7 +200,7 @@
  "Brex": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 282,
   "ok": true,
   "slug": "brex",
@@ -201,7 +224,7 @@
  "CarGurus": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 43,
   "ok": true,
   "slug": "cargurus",
@@ -220,8 +243,8 @@
  "Carvana": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797965722.0907116,
-  "jobs": 1479,
+  "fetched": 1797970963.9496336,
+  "jobs": 1482,
   "ok": true,
   "slug": "carvana",
   "tier": "automotive"
@@ -231,6 +254,16 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Celsius": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
+ "Chanel": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "ChargePoint": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -239,10 +272,15 @@
  "Chime": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
-  "jobs": 78,
+  "fetched": 1797970963.9496336,
+  "jobs": 77,
   "ok": true,
   "slug": "chime",
+  "tier": "big"
+ },
+ "Chipotle": {
+  "checked": 1797970963.9496336,
+  "ok": false,
   "tier": "big"
  },
  "Cisco": {
@@ -255,11 +293,16 @@
   "ok": false,
   "tier": "big"
  },
+ "Coca-Cola": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Coinbase": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
-  "jobs": 220,
+  "fetched": 1797970963.9496336,
+  "jobs": 221,
   "ok": true,
   "slug": "coinbase",
   "tier": "big"
@@ -368,10 +411,15 @@
  "Duolingo": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 61,
   "ok": true,
   "slug": "duolingo",
+  "tier": "big"
+ },
+ "Dutch Bros": {
+  "checked": 1797970963.9496336,
+  "ok": false,
   "tier": "big"
  },
  "Dyson": {
@@ -402,7 +450,7 @@
  "Epic Games": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 105,
   "ok": true,
   "slug": "epicgames",
@@ -410,6 +458,20 @@
  },
  "Estee Lauder": {
   "checked": 1797968337.4895937,
+  "ok": false,
+  "tier": "big"
+ },
+ "Everlane": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 25,
+  "ok": true,
+  "slug": "everlane",
+  "tier": "big"
+ },
+ "Fabletics": {
+  "checked": 1797970963.9496336,
   "ok": false,
   "tier": "big"
  },
@@ -421,7 +483,7 @@
  "Figma": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 152,
   "ok": true,
   "slug": "figma",
@@ -447,6 +509,11 @@
   "ok": false,
   "tier": "big"
  },
+ "Gap": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Garmin": {
   "checked": 1797968337.4895937,
   "ok": false,
@@ -457,6 +524,11 @@
   "ok": false,
   "tier": "automotive"
  },
+ "General Mills": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "General Motors": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -465,7 +537,7 @@
  "Geotab": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 59,
   "ok": true,
   "slug": "geotab",
@@ -510,13 +582,27 @@
   "ok": false,
   "tier": "big"
  },
+ "Gucci": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Gusto": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
-  "jobs": 84,
+  "fetched": 1797970963.9496336,
+  "jobs": 83,
   "ok": true,
   "slug": "gusto",
+  "tier": "big"
+ },
+ "Gymshark": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 11,
+  "ok": true,
+  "slug": "gymshark",
   "tier": "big"
  },
  "HP": {
@@ -533,6 +619,11 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Hermes": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Hertz": {
   "checked": 1797960482.3919067,
   "ok": false,
@@ -540,6 +631,11 @@
  },
  "Hims & Hers": {
   "checked": 1797968337.4895937,
+  "ok": false,
+  "tier": "big"
+ },
+ "Hoka": {
+  "checked": 1797970963.9496336,
   "ok": false,
   "tier": "big"
  },
@@ -615,11 +711,16 @@
  "Kodiak Robotics": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 49,
   "ok": true,
   "slug": "kodiak",
   "tier": "automotive"
+ },
+ "Kraft Heinz": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
  },
  "Kylie Cosmetics": {
   "checked": 1797968337.4895937,
@@ -636,6 +737,11 @@
   "ok": false,
   "tier": "big"
  },
+ "LVMH": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Lear": {
   "checked": 1797960482.3919067,
   "ok": false,
@@ -646,10 +752,24 @@
   "ok": false,
   "tier": "big"
  },
+ "Levi's": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Lime": {
   "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
+ },
+ "Liquid Death": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 1,
+  "ok": true,
+  "slug": "liquiddeath",
+  "tier": "big"
  },
  "Lithia & Driveway": {
   "checked": 1797960482.3919067,
@@ -684,8 +804,8 @@
  "Lyft": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797965722.0907116,
-  "jobs": 159,
+  "fetched": 1797970963.9496336,
+  "jobs": 158,
   "ok": true,
   "slug": "lyft",
   "tier": "automotive"
@@ -695,10 +815,20 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Mars": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Mazda": {
   "checked": 1797959468.0016336,
   "ok": false,
   "tier": "automotive"
+ },
+ "McDonald's": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
  },
  "Mercedes-Benz": {
   "checked": 1797959468.0016336,
@@ -707,6 +837,11 @@
  },
  "Meta": {
   "checked": 1797962883.6760995,
+  "ok": false,
+  "tier": "big"
+ },
+ "Michael Kors": {
+  "checked": 1797970963.9496336,
   "ok": false,
   "tier": "big"
  },
@@ -730,15 +865,25 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Mondelez": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "MongoDB": {
   "checked": 1797965722.0907116,
+  "ok": false,
+  "tier": "big"
+ },
+ "Monster Beverage": {
+  "checked": 1797970963.9496336,
   "ok": false,
   "tier": "big"
  },
  "Motional": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 71,
   "ok": true,
   "slug": "motional",
@@ -747,7 +892,7 @@
  "Motive": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 5,
   "ok": true,
   "slug": "motive",
@@ -762,6 +907,11 @@
   "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
+ },
+ "Nestle": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
  },
  "Netflix": {
   "checked": 1797962883.6760995,
@@ -786,7 +936,7 @@
  "Notion": {
   "ats": "ashby",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 176,
   "ok": true,
   "slug": "notion",
@@ -795,7 +945,7 @@
  "Nuro": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 95,
   "ok": true,
   "slug": "nuro",
@@ -811,6 +961,15 @@
   "ok": false,
   "tier": "big"
  },
+ "Olipop": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 29,
+  "ok": true,
+  "slug": "olipop",
+  "tier": "big"
+ },
  "On": {
   "ats": "greenhouse",
   "checked": 1797968337.4895937,
@@ -823,7 +982,7 @@
  "OpenAI": {
   "ats": "ashby",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 892,
   "ok": true,
   "slug": "openai",
@@ -859,6 +1018,16 @@
   "ok": false,
   "tier": "big"
  },
+ "Pandora": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
+ "Patagonia": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "PayPal": {
   "checked": 1797962883.6760995,
   "ok": false,
@@ -878,10 +1047,15 @@
   "ok": false,
   "tier": "automotive"
  },
+ "PepsiCo": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Perplexity": {
   "ats": "ashby",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 150,
   "ok": true,
   "slug": "perplexity",
@@ -899,8 +1073,8 @@
  "Plaid": {
   "ats": "ashby",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
-  "jobs": 127,
+  "fetched": 1797970963.9496336,
+  "jobs": 126,
   "ok": true,
   "slug": "plaid",
   "tier": "big"
@@ -913,7 +1087,7 @@
  "Polaris": {
   "ats": "greenhouse",
   "checked": 1797959468.0016336,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 0,
   "ok": true,
   "slug": "polaris",
@@ -923,6 +1097,11 @@
   "checked": 1797959468.0016336,
   "ok": false,
   "tier": "automotive"
+ },
+ "Poppi": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
  },
  "Porsche": {
   "checked": 1797959468.0016336,
@@ -949,10 +1128,24 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Quince": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 147,
+  "ok": true,
+  "slug": "quince",
+  "tier": "big"
+ },
+ "Ralph Lauren": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Ramp": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 1,
   "ok": true,
   "slug": "ramp",
@@ -960,6 +1153,11 @@
  },
  "Rare Beauty": {
   "checked": 1797968337.4895937,
+  "ok": false,
+  "tier": "big"
+ },
+ "Red Bull": {
+  "checked": 1797970963.9496336,
   "ok": false,
   "tier": "big"
  },
@@ -975,16 +1173,34 @@
  "Redwood Materials": {
   "ats": "greenhouse",
   "checked": 1797960482.3919067,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 86,
   "ok": true,
   "slug": "redwoodmaterials",
   "tier": "automotive"
  },
+ "Reformation": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 137,
+  "ok": true,
+  "slug": "reformation",
+  "tier": "big"
+ },
+ "Rent the Runway": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 25,
+  "ok": true,
+  "slug": "renttherunway",
+  "tier": "big"
+ },
  "Riot Games": {
   "ats": "greenhouse",
   "checked": 1797965722.0907116,
-  "fetched": 1797965722.0907116,
+  "fetched": 1797970963.9496336,
   "jobs": 189,
   "ok": true,
   "slug": "riotgames",
@@ -1157,10 +1373,24 @@
   "ok": false,
   "tier": "big"
  },
+ "Starbucks": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Stellantis": {
   "checked": 1797959468.0016336,
   "ok": false,
   "tier": "automotive"
+ },
+ "Stitch Fix": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 10,
+  "ok": true,
+  "slug": "stitchfix",
+  "tier": "big"
  },
  "Stripe": {
   "checked": 1797962883.6760995,
@@ -1177,6 +1407,25 @@
   "ok": false,
   "tier": "big"
  },
+ "Sweetgreen": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 59,
+  "ok": true,
+  "slug": "sweetgreen",
+  "tier": "big"
+ },
+ "Taco Bell": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
+ "Tapestry": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "Tesla": {
   "checked": 1797959468.0016336,
   "ok": false,
@@ -1187,8 +1436,18 @@
   "ok": false,
   "tier": "big"
  },
+ "The North Face": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
+ },
  "The Ordinary": {
   "checked": 1797968337.4895937,
+  "ok": false,
+  "tier": "big"
+ },
+ "Tiffany & Co.": {
+  "checked": 1797970963.9496336,
   "ok": false,
   "tier": "big"
  },
@@ -1274,10 +1533,24 @@
   "ok": false,
   "tier": "automotive"
  },
+ "Vuori": {
+  "ats": "greenhouse",
+  "checked": 1797970963.9496336,
+  "fetched": 1797970963.9496336,
+  "jobs": 0,
+  "ok": true,
+  "slug": "vuori",
+  "tier": "big"
+ },
  "Wallbox": {
   "checked": 1797960482.3919067,
   "ok": false,
   "tier": "automotive"
+ },
+ "Warby Parker": {
+  "checked": 1797970963.9496336,
+  "ok": false,
+  "tier": "big"
  },
  "Waymo": {
   "checked": 1797959468.0016336,
