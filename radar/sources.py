@@ -137,8 +137,11 @@ def adzuna(cfg):
 def muse(cfg):
     out = []
     for cat in cfg["muse_categories"]:
-        d = _get("https://www.themuse.com/api/public/jobs",
-                 params={"category": cat, "level": "Internship", "page": 0, "descending": "true"}).json()
+        try:
+            d = _get("https://www.themuse.com/api/public/jobs",
+                     params={"category": cat, "level": "Internship", "page": 1, "descending": "true"}).json()
+        except Exception:
+            continue  # a category name the API does not know should not sink the whole source
         for j in d.get("results", []):
             locs = ", ".join(l.get("name", "") for l in j.get("locations", []))
             out.append(Job("muse", str(j["id"]), (j.get("company") or {}).get("name", ""), j.get("name", ""), locs,
