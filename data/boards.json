@@ -1,0 +1,263 @@
+{
+ "Applied Intuition": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Audi": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Aurora": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "BMW": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Canoo": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "ChargePoint": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Cruise": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Ducati": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "EVgo": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Electrify America": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Fisker": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Ford Motor Company": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Gatik": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "General Motors": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Geotab": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 59,
+  "ok": true,
+  "slug": "geotab",
+  "tier": "automotive"
+ },
+ "Harley-Davidson": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Honda": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Hyundai": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Kia": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Kodiak Robotics": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 49,
+  "ok": true,
+  "slug": "kodiak",
+  "tier": "automotive"
+ },
+ "LiveWire": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Lucid Motors": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Mazda": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Mercedes-Benz": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Motional": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 71,
+  "ok": true,
+  "slug": "motional",
+  "tier": "automotive"
+ },
+ "Motive": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 5,
+  "ok": true,
+  "slug": "motive",
+  "tier": "automotive"
+ },
+ "Nissan": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Nuro": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 95,
+  "ok": true,
+  "slug": "nuro",
+  "tier": "automotive"
+ },
+ "Plus": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Polaris": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 0,
+  "ok": true,
+  "slug": "polaris",
+  "tier": "automotive"
+ },
+ "Polestar": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Porsche": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Rivian": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Samsara": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Scout Motors": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 174,
+  "ok": true,
+  "slug": "scoutmotors",
+  "tier": "automotive"
+ },
+ "Slate Auto": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Stellantis": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Subaru": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Tesla": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Toyota": {
+  "ats": "greenhouse",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 1,
+  "ok": true,
+  "slug": "toyotaconnected",
+  "tier": "automotive"
+ },
+ "Volkswagen": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Volvo Cars": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Waymo": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Zero Motorcycles": {
+  "checked": 1797959468.0016336,
+  "ok": false,
+  "tier": "automotive"
+ },
+ "Zoox": {
+  "ats": "lever",
+  "checked": 1797959468.0016336,
+  "fetched": 1797959468.0016336,
+  "jobs": 281,
+  "ok": true,
+  "slug": "zoox",
+  "tier": "automotive"
+ }
+}
