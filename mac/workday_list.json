@@ -1,0 +1,950 @@
+{
+ "companies": [
+  {
+   "name": "Toyota Motor North America",
+   "tenant": "toyota",
+   "wd": "wd503",
+   "site": "TMNA_College",
+   "tier": "automotive"
+  },
+  {
+   "name": "Nissan North America",
+   "tenant": "alliance",
+   "wd": "wd3",
+   "site": "nissanjobs",
+   "tier": "automotive"
+  },
+  {
+   "name": "General Motors",
+   "tenant": "generalmotors",
+   "wd": "wd5",
+   "site": "Careers_GM",
+   "tier": "automotive"
+  },
+  {
+   "name": "Rivian",
+   "tenant": "rivian",
+   "wd": "wd1",
+   "site": "careers",
+   "tier": "automotive"
+  },
+  {
+   "name": "Polaris",
+   "tenant": "polaris",
+   "wd": "wd5",
+   "site": "PolarisJobs",
+   "tier": "automotive"
+  },
+  {
+   "name": "Cox Automotive",
+   "tenant": "cox",
+   "wd": "wd1",
+   "site": "Cox_External_Career_Site_1",
+   "tier": "automotive"
+  },
+  {
+   "name": "CarMax",
+   "tenant": "carmax",
+   "wd": "wd1",
+   "site": "External",
+   "tier": "automotive"
+  },
+  {
+   "name": "AutoNation",
+   "tenant": "autonation",
+   "wd": "wd5",
+   "site": "Careers",
+   "tier": "automotive"
+  },
+  {
+   "name": "Lithia Motors",
+   "tenant": "lithia",
+   "wd": "wd5",
+   "site": "LithiaCareers",
+   "tier": "automotive"
+  },
+  {
+   "name": "Magna",
+   "tenant": "magna",
+   "wd": "wd3",
+   "site": "Magna",
+   "tier": "automotive",
+   "host": "myworkdaysite"
+  },
+  {
+   "name": "Aptiv",
+   "tenant": "aptiv",
+   "wd": "wd5",
+   "site": "aptiv_careers",
+   "tier": "automotive"
+  },
+  {
+   "name": "BorgWarner",
+   "tenant": "borgwarner",
+   "wd": "wd5",
+   "site": "BorgWarner_Careers",
+   "tier": "automotive"
+  },
+  {
+   "name": "Michelin",
+   "tenant": "michelinhr",
+   "wd": "wd3",
+   "site": "Michelin",
+   "tier": "automotive"
+  },
+  {
+   "name": "Caterpillar",
+   "tenant": "cat",
+   "wd": "wd5",
+   "site": "CaterpillarCareers",
+   "tier": "automotive"
+  },
+  {
+   "name": "Daimler Truck North America",
+   "tenant": "dtna",
+   "wd": "wd5",
+   "site": "dtna_external",
+   "tier": "automotive"
+  },
+  {
+   "name": "Gentex",
+   "tenant": "gentex",
+   "wd": "wd5",
+   "site": "Gentex",
+   "tier": "automotive"
+  },
+  {
+   "name": "Oshkosh",
+   "tenant": "oshkoshcorporation",
+   "wd": "wd5",
+   "site": "Oshkosh",
+   "tier": "automotive"
+  },
+  {
+   "name": "Intel",
+   "tenant": "intel",
+   "wd": "wd1",
+   "site": "External",
+   "tier": "goee"
+  },
+  {
+   "name": "ASML",
+   "tenant": "asml",
+   "wd": "wd3",
+   "site": "asmlext1",
+   "tier": "goee"
+  },
+  {
+   "name": "Salesforce",
+   "tenant": "salesforce",
+   "wd": "wd12",
+   "site": "External_Career_Site",
+   "tier": "big"
+  },
+  {
+   "name": "Adobe",
+   "tenant": "adobe",
+   "wd": "wd5",
+   "site": "external_experienced",
+   "tier": "big"
+  },
+  {
+   "name": "Cisco",
+   "tenant": "cisco",
+   "wd": "wd5",
+   "site": "cisco_careers",
+   "tier": "big"
+  },
+  {
+   "name": "NVIDIA",
+   "tenant": "nvidia",
+   "wd": "wd5",
+   "site": "NVIDIAExternalCareerSite",
+   "tier": "big"
+  },
+  {
+   "name": "Applied Materials",
+   "tenant": "amat",
+   "wd": "wd1",
+   "site": "External",
+   "tier": "big"
+  },
+  {
+   "name": "GE / GE Vernova",
+   "tenant": "gevernova",
+   "wd": "wd5",
+   "site": "vernova_externalsite",
+   "tier": "big"
+  },
+  {
+   "name": "3M",
+   "tenant": "3m",
+   "wd": "wd1",
+   "site": "Search",
+   "tier": "big"
+  },
+  {
+   "name": "Nike",
+   "tenant": "nike",
+   "wd": "wd1",
+   "site": "nke",
+   "tier": "big"
+  },
+  {
+   "name": "Procter & Gamble",
+   "tenant": "pg",
+   "wd": "wd5",
+   "site": 1000,
+   "tier": "big"
+  },
+  {
+   "name": "Coca-Cola",
+   "tenant": "coke",
+   "wd": "wd1",
+   "site": "coca-cola-careers",
+   "tier": "big"
+  },
+  {
+   "name": "Unilever",
+   "tenant": "unilever",
+   "wd": "wd3",
+   "site": "Unilever_Early_Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Walt Disney",
+   "tenant": "disney",
+   "wd": "wd5",
+   "site": "disneycareer",
+   "tier": "big"
+  },
+  {
+   "name": "Walmart",
+   "tenant": "walmart",
+   "wd": "wd504",
+   "site": "WalmartExternal",
+   "tier": "big"
+  },
+  {
+   "name": "Mastercard",
+   "tenant": "mastercard",
+   "wd": "wd1",
+   "site": "Campus",
+   "tier": "big"
+  },
+  {
+   "name": "Visa",
+   "tenant": "visa",
+   "wd": "wd5",
+   "site": "Visa_Early_Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Accenture",
+   "tenant": "accenture",
+   "wd": "wd103",
+   "site": "AccentureCareers",
+   "tier": "big"
+  },
+  {
+   "name": "Avis Budget Group",
+   "tenant": "avisbudget",
+   "wd": "wd1",
+   "site": "abg_careers",
+   "tier": "big"
+  },
+  {
+   "name": "NAPA / Genuine Parts",
+   "tenant": "genpt",
+   "wd": "wd1",
+   "site": "Careers",
+   "tier": "big"
+  },
+  {
+   "name": "United Airlines",
+   "tenant": "united",
+   "wd": "wd108",
+   "site": "United_Airlines",
+   "tier": "big"
+  },
+  {
+   "name": "Southwest Airlines",
+   "tenant": "swa",
+   "wd": "wd1",
+   "site": "external",
+   "tier": "big"
+  },
+  {
+   "name": "Boeing",
+   "tenant": "boeing",
+   "wd": "wd1",
+   "site": "EXTERNAL_CAREERS",
+   "tier": "big"
+  },
+  {
+   "name": "Airbus",
+   "tenant": "ag",
+   "wd": "wd3",
+   "site": "Airbus",
+   "tier": "big"
+  },
+  {
+   "name": "GE Aerospace",
+   "tenant": "geaerospace",
+   "wd": "wd5",
+   "site": "ge_externalsite",
+   "tier": "big"
+  },
+  {
+   "name": "Rolls-Royce",
+   "tenant": "rollsroyce",
+   "wd": "wd3",
+   "site": "Intern_Graduate",
+   "tier": "big"
+  },
+  {
+   "name": "Pratt & Whitney / RTX",
+   "tenant": "globalhr",
+   "wd": "wd5",
+   "site": "rec_rtx_ext_gateway",
+   "tier": "big"
+  },
+  {
+   "name": "Micron",
+   "tenant": "micron",
+   "wd": "wd1",
+   "site": "External",
+   "tier": "big"
+  },
+  {
+   "name": "Broadcom",
+   "tenant": "broadcom",
+   "wd": "wd1",
+   "site": "external_career",
+   "tier": "big"
+  },
+  {
+   "name": "Marvell",
+   "tenant": "marvell",
+   "wd": "wd1",
+   "site": "MarvellCareers",
+   "tier": "big"
+  },
+  {
+   "name": "NXP",
+   "tenant": "nxp",
+   "wd": "wd3",
+   "site": "careers",
+   "tier": "big"
+  },
+  {
+   "name": "Analog Devices",
+   "tenant": "analogdevices",
+   "wd": "wd1",
+   "site": "External",
+   "tier": "big"
+  },
+  {
+   "name": "Microchip",
+   "tenant": "microchiphr",
+   "wd": "wd5",
+   "site": "External",
+   "tier": "big",
+   "host": "myworkdaysite"
+  },
+  {
+   "name": "KLA",
+   "tenant": "kla",
+   "wd": "wd1",
+   "site": "Search",
+   "tier": "big"
+  },
+  {
+   "name": "GlobalFoundries",
+   "tenant": "globalfoundries",
+   "wd": "wd1",
+   "site": "External",
+   "tier": "big"
+  },
+  {
+   "name": "Richemont",
+   "tenant": "richemont",
+   "wd": "wd3",
+   "site": "richemont",
+   "tier": "big"
+  },
+  {
+   "name": "Chanel",
+   "tenant": "cc",
+   "wd": "wd3",
+   "site": "ChanelCareers",
+   "tier": "big"
+  },
+  {
+   "name": "Tapestry",
+   "tenant": "tapestry",
+   "wd": "wd108",
+   "site": "Tapestry_Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Puma",
+   "tenant": "puma",
+   "wd": "wd502",
+   "site": "jobs_at_puma",
+   "tier": "big"
+  },
+  {
+   "name": "Dyson",
+   "tenant": "dyson",
+   "wd": "wd3",
+   "site": "dyson_careers",
+   "tier": "big"
+  },
+  {
+   "name": "Bank of America",
+   "tenant": "ghr",
+   "wd": "wd1",
+   "site": "us-emplsv",
+   "tier": "big"
+  },
+  {
+   "name": "Citi",
+   "tenant": "citi",
+   "wd": "wd5",
+   "site": 2,
+   "tier": "big"
+  },
+  {
+   "name": "Wells Fargo",
+   "tenant": "wf",
+   "wd": "wd1",
+   "site": "WellsFargoJobs",
+   "tier": "big",
+   "host": "myworkdaysite"
+  },
+  {
+   "name": "Morgan Stanley",
+   "tenant": "ms",
+   "wd": "wd5",
+   "site": "External",
+   "tier": "big"
+  },
+  {
+   "name": "Capital One",
+   "tenant": "capitalone",
+   "wd": "wd12",
+   "site": "Capital_One",
+   "tier": "big"
+  },
+  {
+   "name": "U.S. Bank",
+   "tenant": "usbank",
+   "wd": "wd1",
+   "site": "US_Bank_Careers",
+   "tier": "big"
+  },
+  {
+   "name": "PNC",
+   "tenant": "pnc",
+   "wd": "wd5",
+   "site": "External",
+   "tier": "big"
+  },
+  {
+   "name": "Truist",
+   "tenant": "truist",
+   "wd": "wd1",
+   "site": "Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Barclays",
+   "tenant": "barclays",
+   "wd": "wd3",
+   "site": "External_Career_Site_Barclays",
+   "tier": "big"
+  },
+  {
+   "name": "Deutsche Bank",
+   "tenant": "db",
+   "wd": "wd3",
+   "site": "DBWebsite",
+   "tier": "big"
+  },
+  {
+   "name": "BlackRock",
+   "tenant": "blackrock",
+   "wd": "wd1",
+   "site": "BlackRock_Early_Careers_Program",
+   "tier": "big"
+  },
+  {
+   "name": "TransUnion",
+   "tenant": "transunion",
+   "wd": "wd5",
+   "site": "TransUnion",
+   "tier": "big"
+  },
+  {
+   "name": "Target",
+   "tenant": "target",
+   "wd": "wd5",
+   "site": "targetcareers",
+   "tier": "big"
+  },
+  {
+   "name": "Home Depot",
+   "tenant": "homedepot",
+   "wd": "wd5",
+   "site": "careerdepot",
+   "tier": "big"
+  },
+  {
+   "name": "Lowe's",
+   "tenant": "lowes",
+   "wd": "wd5",
+   "site": "LWS_External_CS",
+   "tier": "big"
+  },
+  {
+   "name": "CVS Health",
+   "tenant": "cvshealth",
+   "wd": "wd1",
+   "site": "CVS_Health_Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Johnson & Johnson",
+   "tenant": "jj",
+   "wd": "wd5",
+   "site": "JJ",
+   "tier": "big"
+  },
+  {
+   "name": "Mondelez",
+   "tenant": "mdlz",
+   "wd": "wd3",
+   "site": "External",
+   "tier": "big",
+   "host": "myworkdaysite"
+  },
+  {
+   "name": "Kraft Heinz",
+   "tenant": "heinz",
+   "wd": "wd1",
+   "site": "KraftHeinz_Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Mars",
+   "tenant": "mars",
+   "wd": "wd3",
+   "site": "external",
+   "tier": "big"
+  },
+  {
+   "name": "Anheuser-Busch",
+   "tenant": "abinbev",
+   "wd": "wd1",
+   "site": "USA",
+   "tier": "big"
+  },
+  {
+   "name": "Constellation Brands",
+   "tenant": "cbrands",
+   "wd": "wd5",
+   "site": "CBI_External_Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Motorola Solutions",
+   "tenant": "motorolasolutions",
+   "wd": "wd5",
+   "site": "Careers",
+   "tier": "big"
+  },
+  {
+   "name": "CDW",
+   "tenant": "cdw",
+   "wd": "wd5",
+   "site": "careers",
+   "tier": "big"
+  },
+  {
+   "name": "Verizon",
+   "tenant": "verizon",
+   "wd": "wd12",
+   "site": "verizon-careers",
+   "tier": "big"
+  },
+  {
+   "name": "AT&T",
+   "tenant": "att",
+   "wd": "wd1",
+   "site": "attcollege",
+   "tier": "big"
+  },
+  {
+   "name": "T-Mobile",
+   "tenant": "tmobile",
+   "wd": "wd1",
+   "site": "External",
+   "tier": "big"
+  },
+  {
+   "name": "UPS",
+   "tenant": "hcmportal",
+   "wd": "wd5",
+   "site": "Search",
+   "tier": "big"
+  },
+  {
+   "name": "Shell",
+   "tenant": "shell",
+   "wd": "wd3",
+   "site": "ShellCareers",
+   "tier": "big"
+  },
+  {
+   "name": "Chevron",
+   "tenant": "chevron",
+   "wd": "wd5",
+   "site": "University",
+   "tier": "big"
+  },
+  {
+   "name": "Medtronic",
+   "tenant": "medtronic",
+   "wd": "wd1",
+   "site": "MedtronicCareers",
+   "tier": "big"
+  },
+  {
+   "name": "Avnet",
+   "tenant": "avnet",
+   "wd": "wd1",
+   "site": "external",
+   "tier": "big"
+  },
+  {
+   "name": "Banner Health",
+   "tenant": "bannerhealth",
+   "wd": "wd108",
+   "site": "Careers",
+   "tier": "big"
+  },
+  {
+   "name": "Workday",
+   "tenant": "workday",
+   "wd": "wd5",
+   "site": "Workday_Early_Career",
+   "tier": "big"
+  },
+  {
+   "name": "DriveTime",
+   "tenant": "drivetime",
+   "wd": "wd1",
+   "site": "DriveTime",
+   "tier": "arizona"
+  },
+  {
+   "name": "PayPal",
+   "tenant": "paypal",
+   "wd": "wd1",
+   "site": "jobs",
+   "tier": "arizona"
+  },
+  {
+   "name": "U-Haul",
+   "tenant": "uhaul",
+   "wd": "wd1",
+   "site": "UhaulJobs",
+   "tier": "arizona"
+  },
+  {
+   "name": "Crowe",
+   "tenant": "crowe",
+   "wd": "wd12",
+   "site": "external_careers",
+   "tier": "arizona"
+  },
+  {
+   "name": "CSAA Insurance Group",
+   "tenant": "aaaie",
+   "wd": "wd1",
+   "site": "CSAACareers2",
+   "tier": "arizona"
+  },
+  {
+   "name": "Marsh McLennan",
+   "tenant": "mmc",
+   "wd": "wd1",
+   "site": "mmc",
+   "tier": "arizona"
+  },
+  {
+   "name": "Cambridge Investment Research",
+   "tenant": "cir",
+   "wd": "wd108",
+   "site": "CIR_External_Career_Site",
+   "tier": "arizona"
+  },
+  {
+   "name": "Tucson Electric Power",
+   "tenant": "tep",
+   "wd": "wd1",
+   "site": "tep",
+   "tier": "arizona"
+  },
+  {
+   "name": "Integrity Marketing",
+   "tenant": "integritymarketing",
+   "wd": "wd1",
+   "site": "Integrity",
+   "tier": "arizona"
+  },
+  {
+   "name": "Deckers Brands",
+   "tenant": "deckers",
+   "wd": "wd5",
+   "site": "Deckers",
+   "tier": "arizona"
+  },
+  {
+   "name": "Vanguard",
+   "tenant": "vanguard",
+   "wd": "wd5",
+   "site": "vanguard_external",
+   "tier": "arizona"
+  },
+  {
+   "name": "Sedgwick",
+   "tenant": "sedgwick",
+   "wd": "wd1",
+   "site": "Sedgwick",
+   "tier": "arizona"
+  },
+  {
+   "name": "Blue Cross Blue Shield of Arizona",
+   "tenant": "bcbsaz",
+   "wd": "wd1",
+   "site": "bcbsazcareers",
+   "tier": "arizona"
+  },
+  {
+   "name": "Vitalant",
+   "tenant": "vitalant",
+   "wd": "wd12",
+   "site": "Careers",
+   "tier": "arizona"
+  },
+  {
+   "name": "Centene",
+   "tenant": "centene",
+   "wd": "wd5",
+   "site": "Centene_External",
+   "tier": "arizona"
+  },
+  {
+   "name": "Nationwide",
+   "tenant": "nationwide",
+   "wd": "wd1",
+   "site": "Nationwide_Career",
+   "tier": "arizona"
+  },
+  {
+   "name": "USAA",
+   "tenant": "usaa",
+   "wd": "wd1",
+   "site": "USAAJOBSWD",
+   "tier": "arizona"
+  },
+  {
+   "name": "Maricopa Association of Governments",
+   "tenant": "azmag",
+   "wd": "wd108",
+   "site": "magcareers",
+   "tier": "arizona"
+  },
+  {
+   "name": "Grand Canyon Education",
+   "tenant": "gcu",
+   "wd": "wd1",
+   "site": "GCEC",
+   "tier": "arizona"
+  },
+  {
+   "name": "TD Synnex",
+   "tenant": "synnex",
+   "wd": "wd5",
+   "site": "tdsynnexcareers",
+   "tier": "arizona"
+  },
+  {
+   "name": "Arizona State University",
+   "tenant": "asuep",
+   "wd": "wd5",
+   "site": "ASUEP",
+   "tier": "arizona"
+  },
+  {
+   "name": "Highmark Health",
+   "tenant": "highmarkhealth",
+   "wd": "wd1",
+   "site": "highmark",
+   "tier": "arizona"
+  },
+  {
+   "name": "Rio Tinto",
+   "tenant": "riotinto",
+   "wd": "wd3",
+   "site": "riotinto_careers",
+   "tier": "arizona"
+  },
+  {
+   "name": "Graco",
+   "tenant": "graco",
+   "wd": "wd501",
+   "site": "Graco_Careers",
+   "tier": "arizona"
+  },
+  {
+   "name": "Viavi Solutions",
+   "tenant": "viavisolutions",
+   "wd": "wd1",
+   "site": "careers",
+   "tier": "arizona"
+  }
+ ],
+ "role_patterns": [
+  "sales engineer",
+  "solutions? engineer",
+  "technical sales",
+  "sales development",
+  "business development",
+  "\\bsdr\\b",
+  "\\bbdr\\b",
+  "customer success",
+  "revenue operations",
+  "sales operations",
+  "sales analyst",
+  "account (executive|manager|development)",
+  "inside sales",
+  "partner(ship)?s?",
+  "channel (sales|partner|manager)",
+  "marketing analytics",
+  "data analy",
+  "business analy",
+  "business intelligence",
+  "market research",
+  "consumer research",
+  "customer (insights?|analytics)",
+  "sales analytics",
+  "commercial analytics",
+  "revenue analytics",
+  "insights? analyst",
+  "marketing (science|insights?|intelligence)",
+  "product marketing",
+  "go.to.market",
+  "\\bgtm\\b",
+  "growth",
+  "marketing operations",
+  "martech",
+  "demand gen",
+  "lifecycle marketing",
+  "performance marketing",
+  "marketing",
+  "brand",
+  "communications",
+  "social media",
+  "content",
+  "\\bseo\\b",
+  "campaign",
+  "\\bsales\\b"
+ ],
+ "hard_exclude": [
+  "accounting",
+  "audit",
+  "\\btax\\b",
+  "legal",
+  "attorney",
+  "nurse",
+  "clinical",
+  "pharmac",
+  "technician",
+  "warehouse",
+  "mechanic",
+  "cashier",
+  "integration engineer",
+  "materials",
+  "solution engineer",
+  "engineer co-?op"
+ ],
+ "exclude_title": [
+  "software engineer",
+  "\\bswe\\b",
+  "firmware",
+  "mechanical",
+  "electrical",
+  "hardware",
+  "manufacturing",
+  "quality engineer",
+  "machine learning engineer",
+  "backend",
+  "frontend",
+  "devops",
+  "research scientist",
+  "\\bphd\\b",
+  "graduate",
+  "\\bmba\\b",
+  "master'?s",
+  "data engineer",
+  "data scien",
+  "quant",
+  "product manage",
+  "\\badas\\b",
+  "financial analytics",
+  "accounting",
+  "\\bai\\b",
+  "autonomous",
+  "software",
+  "nurse",
+  "accounting",
+  "audit",
+  "\\btax\\b",
+  "legal",
+  "attorney",
+  "technician",
+  "warehouse",
+  "mechanic",
+  "cashier",
+  "pharmac",
+  "clinical",
+  "lab "
+ ],
+ "strong_override": [
+  "\\bsales\\b",
+  "customer success",
+  "sales engineer",
+  "solutions? engineer",
+  "technical sales",
+  "marketing",
+  "sales analyst",
+  "business development"
+ ],
+ "drop_terms": [
+  "summer 2026",
+  "fall 2026",
+  "winter 2026",
+  "spring 2026",
+  "spring 2027",
+  "winter 2027",
+  "summer 2028",
+  "2028"
+ ],
+ "prefer_terms": [
+  "summer 2027",
+  "fall 2027"
+ ]
+}
