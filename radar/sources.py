@@ -38,7 +38,7 @@ def _iso_ms(ms):
 def greenhouse(co):
     d = _get(f"https://boards-api.greenhouse.io/v1/boards/{co['slug']}/jobs").json()
     return [Job("greenhouse", str(j["id"]), co["name"], j.get("title", ""), (j.get("location") or {}).get("name", ""),
-                j.get("absolute_url", ""), j.get("updated_at", "")) for j in d.get("jobs", [])]
+                j.get("absolute_url", ""), j.get("first_published") or j.get("updated_at", "")) for j in d.get("jobs", [])]
 
 
 def lever(co):
