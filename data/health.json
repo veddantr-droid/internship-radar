@@ -12,7 +12,7 @@
   "ok": true
  },
  "ats:ASML": {
-  "at": "2026-12-31T21:59:52.327703+00:00",
+  "at": "2026-12-31T22:32:14.948332+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://asml.wd3.myworkdayjobs.com/wday/cxs/asml/asmlext1/jobs",
   "jobs": 0,
   "ok": false
@@ -30,7 +30,7 @@
   "ok": true
  },
  "ats:Airbnb": {
-  "at": "2026-12-31T21:59:14.394393+00:00",
+  "at": "2026-12-31T22:32:01.572812+00:00",
   "error": null,
   "jobs": 197,
   "ok": true
@@ -42,19 +42,19 @@
   "ok": false
  },
  "ats:Amazon": {
-  "at": "2026-12-31T21:59:14.394346+00:00",
+  "at": "2026-12-31T22:32:01.071122+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
  },
  "ats:Ambiq": {
-  "at": "2026-12-31T21:59:15.314156+00:00",
+  "at": "2026-12-31T22:32:03.085878+00:00",
   "error": null,
   "jobs": 42,
   "ok": true
  },
  "ats:American Express": {
-  "at": "2026-12-31T21:59:14.394411+00:00",
+  "at": "2026-12-31T22:32:01.572841+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -90,19 +90,19 @@
   "ok": true
  },
  "ats:Axon": {
-  "at": "2026-12-31T21:59:19.274518+00:00",
+  "at": "2026-12-31T22:32:06.008101+00:00",
   "error": null,
   "jobs": 2,
   "ok": true
  },
  "ats:BMW Group": {
-  "at": "2026-12-31T21:59:14.394233+00:00",
+  "at": "2026-12-31T22:31:52.219481+00:00",
   "error": null,
   "jobs": 20,
   "ok": true
  },
  "ats:BNY": {
-  "at": "2026-12-31T21:59:15.314171+00:00",
+  "at": "2026-12-31T22:32:03.085896+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -138,7 +138,7 @@
   "ok": true
  },
  "ats:Bosch": {
-  "at": "2026-12-31T21:59:14.394281+00:00",
+  "at": "2026-12-31T22:31:53.711033+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -174,7 +174,7 @@
   "ok": false
  },
  "ats:ChargePoint": {
-  "at": "2026-12-31T21:59:14.394321+00:00",
+  "at": "2026-12-31T22:31:59.415568+00:00",
   "error": null,
   "jobs": 33,
   "ok": true
@@ -192,13 +192,13 @@
   "ok": true
  },
  "ats:Citizens Financial Group": {
-  "at": "2026-12-31T21:59:19.274508+00:00",
+  "at": "2026-12-31T22:32:06.008088+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Cloudflare": {
-  "at": "2026-12-31T21:59:14.394433+00:00",
+  "at": "2026-12-31T22:32:01.572870+00:00",
   "error": null,
   "jobs": 531,
   "ok": true
@@ -210,7 +210,7 @@
   "ok": true
  },
  "ats:Continental": {
-  "at": "2026-12-31T21:59:14.394287+00:00",
+  "at": "2026-12-31T22:31:53.711040+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -222,7 +222,7 @@
   "ok": true
  },
  "ats:Cummins": {
-  "at": "2026-12-31T21:59:14.394298+00:00",
+  "at": "2026-12-31T22:31:53.711053+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -234,19 +234,19 @@
   "ok": true
  },
  "ats:Datadog": {
-  "at": "2026-12-31T21:59:14.394425+00:00",
+  "at": "2026-12-31T22:32:01.572861+00:00",
   "error": null,
   "jobs": 373,
   "ok": true
  },
  "ats:Dell Technologies": {
-  "at": "2026-12-31T21:59:14.394358+00:00",
+  "at": "2026-12-31T22:32:01.071138+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Denso": {
-  "at": "2026-12-31T21:59:14.394293+00:00",
+  "at": "2026-12-31T22:31:53.711047+00:00",
   "error": null,
   "jobs": 45,
   "ok": true
@@ -264,7 +264,7 @@
   "ok": false
  },
  "ats:Ford Motor Company": {
-  "at": "2026-12-31T21:59:14.394259+00:00",
+  "at": "2026-12-31T22:31:53.711000+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -300,25 +300,25 @@
   "ok": true
  },
  "ats:GoDaddy": {
-  "at": "2026-12-31T21:59:19.274513+00:00",
+  "at": "2026-12-31T22:32:06.008094+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Goldman Sachs": {
-  "at": "2026-12-31T21:59:14.394420+00:00",
+  "at": "2026-12-31T22:32:01.572854+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Hilton": {
-  "at": "2026-12-31T21:59:15.314193+00:00",
+  "at": "2026-12-31T22:32:03.085924+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Honeywell": {
-  "at": "2026-12-31T21:59:14.394367+00:00",
+  "at": "2026-12-31T22:32:01.572775+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -330,13 +330,13 @@
   "ok": false
  },
  "ats:Hyundai Motor America": {
-  "at": "2026-12-31T21:59:14.394253+00:00",
+  "at": "2026-12-31T22:31:53.710992+00:00",
   "error": null,
   "jobs": 20,
   "ok": true
  },
  "ats:Infineon": {
-  "at": "2026-12-31T21:59:15.314140+00:00",
+  "at": "2026-12-31T22:32:03.085869+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
@@ -348,13 +348,13 @@
   "ok": true
  },
  "ats:JPMorgan Chase": {
-  "at": "2026-12-31T21:59:14.394416+00:00",
+  "at": "2026-12-31T22:32:01.572848+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:John Deere": {
-  "at": "2026-12-31T21:59:14.394316+00:00",
+  "at": "2026-12-31T22:31:59.415553+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
@@ -366,7 +366,7 @@
   "ok": true
  },
  "ats:Lam Research": {
-  "at": "2026-12-31T21:59:14.394490+00:00",
+  "at": "2026-12-31T22:32:03.085852+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
@@ -378,7 +378,7 @@
   "ok": false
  },
  "ats:Lucid Motors": {
-  "at": "2026-12-31T21:59:14.394265+00:00",
+  "at": "2026-12-31T22:31:53.711007+00:00",
   "error": null,
   "jobs": 618,
   "ok": true
@@ -390,7 +390,7 @@
   "ok": true
  },
  "ats:Marriott": {
-  "at": "2026-12-31T21:59:15.314187+00:00",
+  "at": "2026-12-31T22:32:03.085917+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -408,13 +408,13 @@
   "ok": true
  },
  "ats:Mercedes-Benz USA": {
-  "at": "2026-12-31T21:59:14.394246+00:00",
+  "at": "2026-12-31T22:31:53.710973+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Michelin": {
-  "at": "2026-12-31T21:59:52.327700+00:00",
+  "at": "2026-12-31T22:32:14.948328+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
   "jobs": 0,
   "ok": false
@@ -432,13 +432,13 @@
   "ok": true
  },
  "ats:Microsoft": {
-  "at": "2026-12-31T21:59:14.394341+00:00",
+  "at": "2026-12-31T22:32:01.071107+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
  },
  "ats:MongoDB": {
-  "at": "2026-12-31T21:59:14.394455+00:00",
+  "at": "2026-12-31T22:32:01.572903+00:00",
   "error": null,
   "jobs": 427,
   "ok": true
@@ -456,7 +456,7 @@
   "ok": true
  },
  "ats:NBCUniversal": {
-  "at": "2026-12-31T21:59:14.394372+00:00",
+  "at": "2026-12-31T22:32:01.572784+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -474,7 +474,7 @@
   "ok": false
  },
  "ats:Netflix": {
-  "at": "2026-12-31T21:59:14.394383+00:00",
+  "at": "2026-12-31T22:32:01.572799+00:00",
   "error": null,
   "jobs": 7,
   "ok": true
@@ -486,25 +486,25 @@
   "ok": true
  },
  "ats:Nissan North America": {
-  "at": "2026-12-31T21:59:52.327694+00:00",
+  "at": "2026-12-31T22:32:14.948307+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://alliance.wd3.myworkdayjobs.com/wday/cxs/alliance/nissanjobs/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:ON Semiconductor": {
-  "at": "2026-12-31T21:59:14.394487+00:00",
+  "at": "2026-12-31T22:32:01.572944+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Okta": {
-  "at": "2026-12-31T21:59:14.394447+00:00",
+  "at": "2026-12-31T22:32:01.572893+00:00",
   "error": null,
   "jobs": 307,
   "ok": true
  },
  "ats:Oracle": {
-  "at": "2026-12-31T21:59:14.394352+00:00",
+  "at": "2026-12-31T22:32:01.071131+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -522,7 +522,7 @@
   "ok": true
  },
  "ats:Palantir": {
-  "at": "2026-12-31T21:59:14.394469+00:00",
+  "at": "2026-12-31T22:32:01.572913+00:00",
   "error": null,
   "jobs": 315,
   "ok": true
@@ -552,19 +552,19 @@
   "ok": true
  },
  "ats:Qualcomm": {
-  "at": "2026-12-31T21:59:14.394362+00:00",
+  "at": "2026-12-31T22:32:01.572758+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
  },
  "ats:Red Bull": {
-  "at": "2026-12-31T21:59:15.314163+00:00",
+  "at": "2026-12-31T22:32:03.085887+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
  },
  "ats:Renesas Electronics": {
-  "at": "2026-12-31T21:59:19.274496+00:00",
+  "at": "2026-12-31T22:32:06.008071+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -594,25 +594,25 @@
   "ok": true
  },
  "ats:Samsara": {
-  "at": "2026-12-31T21:59:14.394328+00:00",
+  "at": "2026-12-31T22:31:59.415577+00:00",
   "error": null,
-  "jobs": 306,
+  "jobs": 307,
   "ok": true
  },
  "ats:Samsung Semiconductor": {
-  "at": "2026-12-31T21:59:14.394476+00:00",
+  "at": "2026-12-31T22:32:01.572930+00:00",
   "error": null,
   "jobs": 65,
   "ok": true
  },
  "ats:ServiceNow": {
-  "at": "2026-12-31T21:59:19.274490+00:00",
+  "at": "2026-12-31T22:32:06.008062+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Sherwin-Williams": {
-  "at": "2026-12-31T21:59:15.314176+00:00",
+  "at": "2026-12-31T22:32:03.085903+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -624,31 +624,31 @@
   "ok": true
  },
  "ats:Spotify": {
-  "at": "2026-12-31T21:59:14.394378+00:00",
+  "at": "2026-12-31T22:32:01.572792+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Starbucks": {
-  "at": "2026-12-31T21:59:19.274474+00:00",
+  "at": "2026-12-31T22:32:06.008043+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
  },
  "ats:Stripe": {
-  "at": "2026-12-31T21:59:14.394400+00:00",
+  "at": "2026-12-31T22:32:01.572821+00:00",
   "error": null,
   "jobs": 717,
   "ok": true
  },
  "ats:Subaru of America": {
-  "at": "2026-12-31T21:59:14.394275+00:00",
+  "at": "2026-12-31T22:31:53.711025+00:00",
   "error": null,
   "jobs": 33,
   "ok": true
  },
  "ats:Sundt": {
-  "at": "2026-12-31T21:59:19.274503+00:00",
+  "at": "2026-12-31T22:32:06.008080+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -660,7 +660,7 @@
   "ok": true
  },
  "ats:Texas Instruments": {
-  "at": "2026-12-31T21:59:14.394482+00:00",
+  "at": "2026-12-31T22:32:01.572937+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -678,7 +678,7 @@
   "ok": true
  },
  "ats:Twilio": {
-  "at": "2026-12-31T21:59:14.394441+00:00",
+  "at": "2026-12-31T22:32:01.572886+00:00",
   "error": null,
   "jobs": 111,
   "ok": true
@@ -690,7 +690,7 @@
   "ok": true
  },
  "ats:Uber": {
-  "at": "2026-12-31T21:59:14.394388+00:00",
+  "at": "2026-12-31T22:32:01.572806+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -708,7 +708,7 @@
   "ok": true
  },
  "ats:Vertiv": {
-  "at": "2026-12-31T21:59:15.314182+00:00",
+  "at": "2026-12-31T22:32:03.085910+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -732,7 +732,7 @@
   "ok": true
  },
  "ats:Waymo": {
-  "at": "2026-12-31T21:59:14.394304+00:00",
+  "at": "2026-12-31T22:31:53.711059+00:00",
   "error": null,
   "jobs": 292,
   "ok": true
@@ -744,15 +744,15 @@
   "ok": true
  },
  "discover": {
-  "at": "2026-12-31T21:59:14.394154+00:00",
+  "at": "2026-12-31T22:31:51.323116+00:00",
   "error": null,
-  "jobs": 9583,
+  "jobs": 4879,
   "ok": true
  },
  "discover_summary": {
   "error": null,
-  "jobs": 9583,
-  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 40 this run, 0 errors",
+  "jobs": 4879,
+  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 31 this run, 0 errors",
   "ok": true
  },
  "muse": {
@@ -762,9 +762,9 @@
   "ok": true
  },
  "simplify": {
-  "at": "2026-12-31T21:59:52.327653+00:00",
+  "at": "2026-12-31T22:32:06.008108+00:00",
   "error": null,
-  "jobs": 5816,
+  "jobs": 5815,
   "ok": true
  }
 }
