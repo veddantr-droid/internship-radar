@@ -77,7 +77,7 @@
 - {name: Amazon, tier: big, aliases: [amazon, amazon web services, aws, amazon.com services], careers: "https://www.amazon.jobs/", ats: amazon}
 - {name: Apple, tier: big, aliases: [apple, apple inc], careers: "https://jobs.apple.com/"}
 - {name: Meta, tier: big, aliases: [meta, meta platforms, facebook], careers: "https://www.metacareers.com/"}
-- {name: Salesforce, tier: big, aliases: [salesforce], ats: workday, tenant: salesforce, wd: wd12, site: External_Career_Site, verify: true, careers: "https://careers.salesforce.com/"}
+- {name: Salesforce, tier: big, aliases: [salesforce], ats: workday, tenant: salesforce, wd: wd12, site: Futureforce_Internships, verify: true, careers: "https://careers.salesforce.com/"}
 - {name: HubSpot, tier: big, aliases: [hubspot], careers: "https://www.hubspot.com/careers"}
 - {name: Adobe, tier: big, aliases: [adobe], ats: workday, tenant: adobe, wd: wd5, site: external_experienced, verify: true, careers: "https://careers.adobe.com/"}
 - {name: Oracle, tier: big, aliases: [oracle], ats: oracle, host: eeho.fa.us2.oraclecloud.com, site: CX_45001}
@@ -299,3 +299,10 @@
 - {name: Rio Tinto, tier: arizona, aliases: ["rio tinto"], ats: workday, tenant: riotinto, wd: wd3, site: riotinto_careers}
 - {name: Graco, tier: arizona, aliases: ["graco"], ats: workday, tenant: graco, wd: wd501, site: Graco_Careers}
 - {name: Viavi Solutions, tier: arizona, aliases: ["viavi solutions"], ats: workday, tenant: viavisolutions, wd: wd1, site: careers}
+
+# ---------------- AI ALLIANCE / HIGH-GROWTH TECH (from the 'upside companies' reel) ----------------
+- {name: CrowdStrike, tier: big, aliases: ["crowdstrike"], ats: workday, tenant: crowdstrike, wd: wd5, site: crowdstrikecareers}
+- {name: Palo Alto Networks, tier: big, aliases: ["palo alto networks"], ats: workday, tenant: paloaltonetworks, wd: wd5, site: panwexternalcareers}
+- {name: Hewlett Packard Enterprise, tier: big, aliases: ["hewlett packard enterprise", "hpe"], ats: workday, tenant: hpe, wd: wd5, site: jobsathpe}
+- {name: Red Hat, tier: big, aliases: ["red hat"], ats: workday, tenant: redhat, wd: wd5, site: jobs}
+- {name: Trend Micro, tier: big, aliases: ["trend micro", "trendai"], ats: workday, tenant: trendmicro, wd: wd3, site: External}
