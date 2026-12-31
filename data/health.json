@@ -1,6 +1,6 @@
 {
  "adzuna": {
-  "at": "2026-12-31T19:29:16.766554+00:00",
+  "at": "2026-12-31T20:31:53.344795+00:00",
   "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set (free key at developer.adzuna.com)",
   "jobs": 0,
   "ok": false
@@ -744,19 +744,19 @@
   "ok": true
  },
  "discover": {
-  "at": "2026-12-31T20:26:01.189410+00:00",
+  "at": "2026-12-31T20:31:18.255393+00:00",
   "error": null,
-  "jobs": 0,
+  "jobs": 9583,
   "ok": true
  },
  "discover_summary": {
   "error": null,
-  "jobs": 0,
-  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 0 this run, 0 errors",
+  "jobs": 9583,
+  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 40 this run, 0 errors",
   "ok": true
  },
  "muse": {
-  "at": "2026-12-31T19:29:16.766516+00:00",
+  "at": "2026-12-31T20:31:53.344763+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
