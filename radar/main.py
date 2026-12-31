@@ -75,14 +75,19 @@ def collect(cfg, companies, state, now, health, only=None, brands=(), boards=Non
         seen_at = state.setdefault("workday_last", {})
         order = sorted(wd_queue, key=lambda c: (seen_at.get(c["name"], 0), c.get("tier") not in ("automotive", "goee", "big")))
         budget = time.time() + cfg.get("workday_budget_seconds", 240)
-        results = []
+        results, blocked = [], 0
         for c in order:
             if time.time() > budget:
                 break
             name, res, err = run((f"ats:{c['name']}", lambda c=c: sources.workday(c)))
             if err is None or "429" not in err:
                 seen_at[c["name"]] = now
+                blocked = 0
+            else:
+                blocked += 1
             results.append((name, res, err))
+            if blocked >= 3:   # Workday is refusing this machine's address: stop, try again next run
+                break
             time.sleep(cfg.get("workday_gap_seconds", 2))
         return results
 

@@ -81,13 +81,13 @@ def _wd_posted(text):
     return (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
 
 
-def _post_json(url, body, tries=4):
+def _post_json(url, body, tries=2):
     for attempt in range(tries):
         r = requests.post(url, headers={**UA, "Content-Type": "application/json", "Accept": "application/json"},
                           timeout=TIMEOUT, json=body)
         if r.status_code in (429, 503):
             wait = r.headers.get("Retry-After", "")
-            time.sleep(min(int(wait), 30) if wait.isdigit() else 5 * (attempt + 1))
+            time.sleep(min(int(wait), 10) if wait.isdigit() else 3)
             continue
         r.raise_for_status()
         return r.json()
@@ -127,7 +127,7 @@ def oracle(co):
     url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
            f"&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},facetsList=LOCATIONS,"
            f"limit=50,keyword=%22{co.get('search', 'intern')}%22,sortBy=POSTING_DATES_DESC")
-    d = _get(url, headers={**UA, "Accept": "application/json"}).json()
+    d = _get(url).json()
     items = (d.get("items") or [{}])[0].get("requisitionList", []) if d.get("items") else []
     return [Job("oracle", str(j.get("Id")), co["name"], j.get("Title", ""), j.get("PrimaryLocation", "") or "",
                 f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{j.get('Id')}", j.get("PostedDate", "") or "",
