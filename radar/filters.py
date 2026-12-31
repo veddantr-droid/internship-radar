@@ -55,6 +55,18 @@ def posted_age_hours(posted):
     return None
 
 
+def effective_max_age(cfg):
+    """max_age_hours, or a temporary wider window until a set date (e.g. 96h for one day)."""
+    base = float(cfg.get("max_age_hours", 30))
+    tmp = cfg.get("temp_max_age") or {}
+    try:
+        if tmp and datetime.now(timezone.utc) < datetime.fromisoformat(str(tmp["until_utc"])):
+            return float(tmp["hours"])
+    except (KeyError, ValueError, TypeError):
+        pass
+    return base
+
+
 AZ_RE = re.compile(r"(,\s*AZ\b)|\b(arizona|phoenix|tempe|chandler|scottsdale|mesa|gilbert|tucson|glendale, az)\b", re.I)
 
 
@@ -87,7 +99,7 @@ class Evaluator:
         self.interest = {name: g.get("interest_bonus", 0) for name, g in cfg["role_groups"].items()}
         self.hard = c(cfg.get("hard_exclude", []))
         self.skip_companies = c(cfg.get("exclude_companies", []))
-        self.max_age_hours = float(cfg.get("max_age_hours", 30))
+        self.max_age_hours = effective_max_age(cfg)
         self.exclude = c(cfg["exclude_title"])
         self.strong = c(cfg["strong_override"])
         self.drop_desc = c(cfg["drop_description"])

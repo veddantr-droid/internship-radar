@@ -143,7 +143,7 @@ def main(argv=None):
     fresh_rows.sort(key=lambda r: -int(r["score"]))
     if fresh_rows:
         store.write_rows(P("data", "jobs.csv"), fresh_rows, cfg["keep_rows"])
-    store.write_live(P("data", "live.csv"), live, cfg.get("max_age_hours", 30))
+    store.write_live(P("data", "live.csv"), live, ev.max_age_hours)
     store.save_json(P("data", "seen.json"), seen)
     store.save_json(P("data", "state.json"), state)
     store.save_json(P("data", "health.json"), health)
