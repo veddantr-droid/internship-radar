@@ -1,7 +1,8 @@
 """Job sources. Each fetcher returns a list[Job] and raises on failure; main.py records failures in the health report."""
 import os
+import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import requests
 
 from .models import Job
@@ -68,33 +69,120 @@ def smartrecruiters(co):
     return out
 
 
-def workday(co):
-    host = f"https://{co['tenant']}.{co['wd']}.myworkdayjobs.com"
-    api = f"{host}/wday/cxs/{co['tenant']}/{co['site']}/jobs"
-    out, offset = [], 0
-    while offset < 100:
-        for attempt in range(4):
-            r = requests.post(api, headers={**UA, "Content-Type": "application/json", "Accept": "application/json"}, timeout=TIMEOUT,
-                              json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"})
-            if r.status_code == 429:
-                time.sleep(4 * (attempt + 1))
-                continue
-            break
+def _wd_posted(text):
+    """Workday says 'Posted Today', 'Posted Yesterday', 'Posted 3 Days Ago', 'Posted 30+ Days Ago'."""
+    t = (text or "").lower()
+    days = 0 if "today" in t else 1 if "yesterday" in t else None
+    if days is None:
+        m = re.search(r"(\d+)\+?\s*day", t)
+        days = int(m.group(1)) if m else None
+    if days is None:
+        return text or ""
+    return (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+
+
+def _post_json(url, body, tries=4):
+    for attempt in range(tries):
+        r = requests.post(url, headers={**UA, "Content-Type": "application/json", "Accept": "application/json"},
+                          timeout=TIMEOUT, json=body)
+        if r.status_code in (429, 503):
+            wait = r.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 30) if wait.isdigit() else 5 * (attempt + 1))
+            continue
         r.raise_for_status()
-        time.sleep(1.2)
-        posts = r.json().get("jobPostings", [])
-        if not posts:
-            break
+        return r.json()
+    r.raise_for_status()
+
+
+def workday(co):
+    """Workday career sites. Two address styles: tenant.wdN.myworkdayjobs.com and wdN.myworkdaysite.com/recruiting/tenant."""
+    t, wd, site = co["tenant"], co["wd"], co["site"]
+    if co.get("host") == "myworkdaysite":
+        base = f"https://{wd}.myworkdaysite.com"
+        link = f"{base}/recruiting/{t}/{site}"
+    else:
+        base = f"https://{t}.{wd}.myworkdayjobs.com"
+        link = f"{base}/en-US/{site}"
+    api = f"{base}/wday/cxs/{t}/{site}/jobs"
+    out, offset = [], 0
+    while offset < 60:
+        posts = _post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": co.get("search", "intern")})
+        posts = (posts or {}).get("jobPostings", [])
         for p in posts:
             ext = p.get("externalPath", "")
             ident = (p.get("bulletFields") or [ext])[0]
             out.append(Job("workday", str(ident), co["name"], p.get("title", ""), p.get("locationsText", ""),
-                           f"{host}/en-US/{co['site']}{ext}", p.get("postedOn", "")))
+                           f"{link}{ext}", _wd_posted(p.get("postedOn", ""))))
+        # only read further pages while the results are still fresh (posted in the last 2 days)
+        if len(posts) < 20 or not all(("today" in (p.get("postedOn") or "").lower() or "yesterday" in (p.get("postedOn") or "").lower()) for p in posts):
+            break
         offset += 20
+        time.sleep(1.5)
     return out
 
 
-ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters, "workday": workday}
+def oracle(co):
+    """Oracle Recruiting Cloud (Ford, Texas Instruments, American Express, Goldman Sachs, JPMorgan...). Newest first."""
+    host, site = co["host"], co["site"]
+    url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+           f"&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},facetsList=LOCATIONS,"
+           f"limit=50,keyword=%22{co.get('search', 'intern')}%22,sortBy=POSTING_DATES_DESC")
+    d = _get(url, headers={**UA, "Accept": "application/json"}).json()
+    items = (d.get("items") or [{}])[0].get("requisitionList", []) if d.get("items") else []
+    return [Job("oracle", str(j.get("Id")), co["name"], j.get("Title", ""), j.get("PrimaryLocation", "") or "",
+                f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{j.get('Id')}", j.get("PostedDate", "") or "",
+                j.get("ShortDescriptionStr", "") or "") for j in items]
+
+
+def eightfold(co):
+    """Eightfold career sites (Microsoft, John Deere, Qualcomm, Lam Research, Infineon, Starbucks, Netflix)."""
+    host, dom = co["host"], co["domain"]
+    q = co.get("search", "intern")
+    try:
+        d = _get(f"https://{host}/api/apply/v2/jobs", params={"domain": dom, "query": q, "num": 50, "start": 0,
+                                                             "sort_by": "timestamp"}).json()
+        pos = d.get("positions", [])
+        return [Job("eightfold", str(p.get("id")), co["name"], p.get("name", ""), p.get("location", "") or "",
+                    p.get("canonicalPositionUrl") or f"https://{host}/careers/job/{p.get('id')}",
+                    _iso_ms((p.get("t_create") or 0) * 1000)) for p in pos]
+    except requests.RequestException:
+        d = _get(f"https://{host}/api/pcsx/search", params={"domain": dom, "query": q, "start": 0,
+                                                           "sort_by": "timestamp"}).json()
+        pos = (d.get("data") or {}).get("positions", [])
+        return [Job("eightfold", str(p.get("id")), co["name"], p.get("name", ""), ", ".join(p.get("locations") or []),
+                    f"https://{host}" + (p.get("positionUrl") or f"/careers/job/{p.get('id')}"),
+                    _iso_ms((p.get("postedTs") or 0) * 1000)) for p in pos]
+
+
+def amazon(co):
+    d = _get("https://www.amazon.jobs/en/search.json", params={"base_query": co.get("search", "intern"), "result_limit": 100,
+                                                              "sort": "recent", "country": "USA"}).json()
+    return [Job("amazon", str(j.get("id_icims") or j.get("id")), co["name"], j.get("title", ""),
+                j.get("normalized_location") or j.get("location", ""), "https://www.amazon.jobs" + j.get("job_path", ""),
+                j.get("posted_date", ""), j.get("basic_qualifications", "") or "") for j in d.get("jobs", [])]
+
+
+def successfactors(co):
+    """SAP SuccessFactors career sites (BMW Group, Hyundai, Lam Research...) publish an RSS feed of open jobs."""
+    import xml.etree.ElementTree as ET
+    host = co["host"]
+    r = _get(f"https://{host}/services/rss/job/", params={"locale": "en_US", "keywords": co.get("search", "intern")})
+    root = ET.fromstring(r.content)
+    out = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        loc = ""
+        m = re.search(r"\(([^()]*)\)\s*$", title)
+        if m:
+            loc, title = m.group(1), title[:m.start()].strip()
+        out.append(Job("successfactors", link.rstrip("/").split("/")[-1] or link, co["name"], title, loc, link,
+                       it.findtext("pubDate") or "", re.sub(r"<[^>]+>", " ", it.findtext("description") or "")))
+    return out
+
+
+ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters, "workday": workday,
+       "oracle": oracle, "eightfold": eightfold, "amazon": amazon, "successfactors": successfactors}
 
 
 # ---------- aggregators ----------

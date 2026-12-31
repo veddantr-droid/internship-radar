@@ -1,5 +1,6 @@
 """Decides whether a posting is a relevant internship and how well it fits."""
 import re
+from datetime import datetime, timezone
 from urllib.parse import quote_plus
 
 INTERN_RE = re.compile(
@@ -19,6 +20,9 @@ EUROPE_RE = re.compile(r"\b(united kingdom|uk|london|manchester|ireland|dublin|g
                        r"europe|emea)\b", re.I)
 OTHER_RE = re.compile(r"\b(canada|toronto|vancouver|mexico|brazil|australia|sydney|melbourne|south africa|nigeria|egypt|"
                       r"argentina|chile|colombia)\b", re.I)
+
+
+AZ_RE = re.compile(r"(,\s*AZ\b)|\b(arizona|phoenix|tempe|chandler|scottsdale|mesa|gilbert|tucson|glendale, az)\b", re.I)
 
 
 def detect_region(location: str) -> str:
@@ -121,7 +125,11 @@ class Evaluator:
 
     def score(self, job, explicit_2027):
         s = job.cpt_fit * 10 + self.interest.get(job.role_type, 0)
-        s += {"automotive": 15, "goee": 15, "big": 8}.get(job.tier, 0)
+        s += {"automotive": 15, "goee": 15, "big": 8, "arizona": 6}.get(job.tier, 0)
+        if AZ_RE.search(job.location or ""):
+            s += 6   # Arizona: you can work while studying, no relocation
+        if (job.posted or "")[:10] == datetime.now(timezone.utc).date().isoformat():
+            s += 5   # posted today: apply first
         s += 10 if explicit_2027 else 0
         reg = self.regions.get(job.region)
         if reg:

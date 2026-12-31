@@ -46,10 +46,15 @@ def collect(cfg, companies, state, now, health, only=None, brands=(), boards=Non
             health["discover_summary"] = {"ok": True, "jobs": len(res), "error": None, "note": summary}
             return res
         tasks.append(("discover", disc))
+    wd_queue = []
     if (only in (None, "ats")) and due(state, "ats", cfg["cadence_minutes"]["ats"], now):
         for c in companies:
             fn = sources.ATS.get(c.get("ats"))
-            if fn:
+            if not fn:
+                continue
+            if c["ats"] == "workday":
+                wd_queue.append(c)   # Workday rate-limits shared IPs: read these one at a time, below
+            else:
                 tasks.append((f"ats:{c['name']}", lambda c=c, fn=fn: fn(c)))
         state.setdefault("last_run", {})["ats"] = now
     for group, fn in (("muse", sources.muse), ("adzuna", sources.adzuna), ("simplify", sources.simplify)):
@@ -65,8 +70,28 @@ def collect(cfg, companies, state, now, health, only=None, brands=(), boards=Non
         except Exception as e:  # noqa
             return name, [], f"{type(e).__name__}: {str(e)[:160]}"
 
+    def workday_lane():
+        """Oldest-checked first, one request at a time, within a time budget; the rest wait for the next run."""
+        seen_at = state.setdefault("workday_last", {})
+        order = sorted(wd_queue, key=lambda c: (seen_at.get(c["name"], 0), c.get("tier") not in ("automotive", "goee", "big")))
+        budget = time.time() + cfg.get("workday_budget_seconds", 240)
+        results = []
+        for c in order:
+            if time.time() > budget:
+                break
+            name, res, err = run((f"ats:{c['name']}", lambda c=c: sources.workday(c)))
+            if err is None or "429" not in err:
+                seen_at[c["name"]] = now
+            results.append((name, res, err))
+            time.sleep(cfg.get("workday_gap_seconds", 2))
+        return results
+
     with ThreadPoolExecutor(max_workers=8) as ex:
+        lane = ex.submit(workday_lane) if wd_queue else None
         for name, res, err in ex.map(run, tasks):
+            health[name] = {"ok": err is None, "jobs": len(res), "error": err, "at": datetime.now(timezone.utc).isoformat()}
+            jobs.extend(res)
+        for name, res, err in (lane.result() if lane else []):
             health[name] = {"ok": err is None, "jobs": len(res), "error": err, "at": datetime.now(timezone.utc).isoformat()}
             jobs.extend(res)
     return jobs
@@ -88,7 +113,12 @@ def main(argv=None):
     now = time.time()
     first_run = not seen
 
+    known_feeds = set(state.get("known_feeds", []))
     raw = collect(cfg, companies, state, now, health, args.only, brands, boards)
+    # a company feed read for the first time lists everything already open: save it quietly, alert only on later posts
+    from_feeds = {j.company for j in raw if j.source in sources.ATS}
+    quiet = from_feeds - known_feeds if known_feeds or seen else set()
+    state["known_feeds"] = sorted(known_feeds | from_feeds)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
     fresh_rows, batch_keys = [], set()
     for j in raw:
@@ -110,7 +140,7 @@ def main(argv=None):
     store.save_json(P("data", "health.json"), health)
     store.save_json(P("data", "boards.json"), boards)
 
-    alertable = [r for r in fresh_rows if int(r["score"]) >= cfg["alert_threshold"]]
+    alertable = [r for r in fresh_rows if int(r["score"]) >= cfg["alert_threshold"] and r["company"] not in quiet]
     log = [f"fetched {len(raw)} postings, {len(fresh_rows)} new matches, {len(alertable)} above alert threshold"]
     failing = {k: v["error"] for k, v in health.items() if not v["ok"]}
     if failing:
