@@ -138,7 +138,7 @@
    "name": "Salesforce",
    "tenant": "salesforce",
    "wd": "wd12",
-   "site": "External_Career_Site",
+   "site": "Futureforce_Internships",
    "tier": "big"
   },
   {
@@ -815,6 +815,41 @@
    "wd": "wd1",
    "site": "careers",
    "tier": "arizona"
+  },
+  {
+   "name": "CrowdStrike",
+   "tenant": "crowdstrike",
+   "wd": "wd5",
+   "site": "crowdstrikecareers",
+   "tier": "big"
+  },
+  {
+   "name": "Palo Alto Networks",
+   "tenant": "paloaltonetworks",
+   "wd": "wd5",
+   "site": "panwexternalcareers",
+   "tier": "big"
+  },
+  {
+   "name": "Hewlett Packard Enterprise",
+   "tenant": "hpe",
+   "wd": "wd5",
+   "site": "jobsathpe",
+   "tier": "big"
+  },
+  {
+   "name": "Red Hat",
+   "tenant": "redhat",
+   "wd": "wd5",
+   "site": "jobs",
+   "tier": "big"
+  },
+  {
+   "name": "Trend Micro",
+   "tenant": "trendmicro",
+   "wd": "wd3",
+   "site": "External",
+   "tier": "big"
   }
  ],
  "role_patterns": [
