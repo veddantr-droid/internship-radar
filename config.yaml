@@ -84,3 +84,7 @@ exclude_companies:
   - 'asu foundation'
 # Drop any job whose real posting date (from the company site) is older than this.
 max_age_hours: 30
+# One-day wider window Veddant asked for on Dec 31, 2026 (ends at midnight Phoenix time).
+temp_max_age:
+  hours: 96
+  until_utc: "2027-01-01T07:00:00+00:00"
