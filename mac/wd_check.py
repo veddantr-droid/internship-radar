@@ -131,9 +131,32 @@ def main():
         for company, title, loc, url, when in fresh:
             w.writerow([datetime.now().strftime("%Y-%m-%d %H:%M"), company, title, loc, posted(when) or when, url])
     json.dump(seen, open(SEEN, "w"))
+    send_to_sheet(fresh)
     if fresh and not first:
         notify(fresh, topic)
     log(f"checked {ok} sites ({fail} failed), {len(fresh)} new{' (first run: saved quietly)' if first else ''}")
+
+
+def send_to_sheet(rows):
+    """Send fresh Workday jobs to the tracker's Today tab (Apps Script web app URL in ~/.internship-radar/sheet_url)."""
+    path = os.path.join(HOME, "sheet_url")
+    if not rows or not os.path.exists(path):
+        return
+    url = open(path).read().strip()
+    now = datetime.now(timezone.utc)
+    jobs = []
+    for company, title, loc, link, when in rows:
+        t = (when or "").lower()
+        ts = now if "today" in t else now - timedelta(hours=24)
+        jobs.append({"company": company, "title": title, "location": loc, "apply_link": link,
+                     "posted_utc": ts.isoformat(timespec="minutes")})
+    try:
+        req = urllib.request.Request(url, data=json.dumps({"jobs": jobs}).encode(),
+                                     headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=30).read()
+        log(f"sent {len(jobs)} jobs to the sheet")
+    except Exception as e:
+        log(f"sheet send failed: {type(e).__name__} {str(e)[:80]}")
 
 
 if __name__ == "__main__":
