@@ -50,3 +50,24 @@ def write_rows(path, new_rows, keep):
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)
+
+
+def write_live(path, live, max_age_hours=30):
+    """All matched jobs whose company-site posting time is within max_age_hours, newest first.
+    Keeps earlier rows that are still fresh, since slow feeds (Workday) are not read every run."""
+    from datetime import datetime, timezone
+    def age(r):
+        try:
+            return (datetime.now(timezone.utc) - datetime.fromisoformat(r["posted_utc"])).total_seconds() / 3600
+        except (ValueError, KeyError, TypeError):
+            return 1e9
+    keyf = lambda r: (r.get("apply_link") or "").split("?")[0]
+    rows = {keyf(r): r for r in read_rows(path) if age(r) <= max_age_hours}
+    for r in live.values():
+        rows[keyf(r)] = r
+    out = sorted((r for r in rows.values() if age(r) <= max_age_hours), key=lambda r: r["posted_utc"], reverse=True)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(out)

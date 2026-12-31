@@ -125,12 +125,15 @@ def main(argv=None):
     quiet = from_feeds - known_feeds if known_feeds or seen else set()
     state["known_feeds"] = sorted(known_feeds | from_feeds)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
-    fresh_rows, batch_keys = [], set()
+    fresh_rows, batch_keys, live = [], set(), {}
     for j in raw:
         if not j.url or not j.company:
             continue
         if not ev.evaluate(j):
             continue
+        row = store.job_row(j, now_iso)
+        if row["posted_utc"]:
+            live[j.key] = row   # every open match posted in the last day, seen before or not
         if j.key in seen or j.key in batch_keys:
             continue
         batch_keys.add(j.key)
@@ -140,6 +143,7 @@ def main(argv=None):
     fresh_rows.sort(key=lambda r: -int(r["score"]))
     if fresh_rows:
         store.write_rows(P("data", "jobs.csv"), fresh_rows, cfg["keep_rows"])
+    store.write_live(P("data", "live.csv"), live, cfg.get("max_age_hours", 30))
     store.save_json(P("data", "seen.json"), seen)
     store.save_json(P("data", "state.json"), state)
     store.save_json(P("data", "health.json"), health)
