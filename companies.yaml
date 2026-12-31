@@ -17,7 +17,7 @@
 - {name: General Motors, tier: automotive, aliases: [gm, general motors, chevrolet, cadillac, gmc, buick, gm financial], ats: workday, tenant: generalmotors, wd: wd5, site: Careers_GM, verify: true, careers: "https://search-careers.gm.com/"}
 - {name: Stellantis, tier: automotive, aliases: [stellantis, jeep, ram trucks, dodge, chrysler, fca us]}
 - {name: Tesla, tier: automotive, aliases: [tesla, tesla inc], careers: "https://www.tesla.com/careers"}
-- {name: Rivian, tier: automotive, aliases: [rivian, rivian automotive], ats: workday, tenant: rivian, wd: wd1, site: careers, verify: true, careers: "https://careers.rivian.com/"}
+- {name: Rivian, tier: automotive, aliases: [rivian, rivian automotive], careers: "https://careers.rivian.com/"}
 - {name: Lucid Motors, tier: automotive, aliases: [lucid, lucid motors, lucid group], ats: greenhouse, slug: lucidmotors}
 - {name: Volvo Cars, tier: automotive, aliases: [volvo cars, volvo car usa, polestar]}
 - {name: Subaru of America, tier: automotive, aliases: [subaru, subaru of america], ats: oracle, host: hcal.fa.us2.oraclecloud.com, site: CX_1001}
