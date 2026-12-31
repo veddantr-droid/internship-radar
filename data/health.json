@@ -1,6 +1,6 @@
 {
  "adzuna": {
-  "at": "2026-12-31T03:31:30.028436+00:00",
+  "at": "2026-12-31T04:56:53.817925+00:00",
   "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set (free key at developer.adzuna.com)",
   "jobs": 0,
   "ok": false
@@ -12,16 +12,58 @@
   "ok": false
  },
  "ats:Airbnb": {
-  "at": "2026-12-31T04:28:12.967198+00:00",
+  "at": "2026-12-31T04:56:26.432634+00:00",
   "error": null,
   "jobs": 197,
   "ok": true
+ },
+ "ats:Amazon": {
+  "at": "2026-12-31T04:56:26.067032+00:00",
+  "error": null,
+  "jobs": 100,
+  "ok": true
+ },
+ "ats:Ambiq": {
+  "at": "2026-12-31T04:56:26.432751+00:00",
+  "error": null,
+  "jobs": 42,
+  "ok": true
+ },
+ "ats:American Express": {
+  "at": "2026-12-31T04:56:26.432661+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
  },
  "ats:Applied Materials": {
   "at": "2026-12-31T04:28:06.110740+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
   "jobs": 0,
   "ok": false
+ },
+ "ats:Axon": {
+  "at": "2026-12-31T04:56:26.432811+00:00",
+  "error": null,
+  "jobs": 2,
+  "ok": true
+ },
+ "ats:BMW Group": {
+  "at": "2026-12-31T04:56:15.093851+00:00",
+  "error": null,
+  "jobs": 20,
+  "ok": true
+ },
+ "ats:BNY": {
+  "at": "2026-12-31T04:56:26.432762+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Bosch": {
+  "at": "2026-12-31T04:56:15.093915+00:00",
+  "error": null,
+  "jobs": 100,
+  "ok": true
  },
  "ats:CarMax": {
   "at": "2026-12-31T04:27:39.134722+00:00",
@@ -30,44 +72,92 @@
   "ok": false
  },
  "ats:ChargePoint": {
-  "at": "2026-12-31T04:27:39.134737+00:00",
+  "at": "2026-12-31T04:56:20.153170+00:00",
   "error": null,
   "jobs": 33,
   "ok": true
  },
+ "ats:Citizens Financial Group": {
+  "at": "2026-12-31T04:56:26.432801+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
  "ats:Cloudflare": {
-  "at": "2026-12-31T04:28:13.524741+00:00",
+  "at": "2026-12-31T04:56:26.432684+00:00",
   "error": null,
   "jobs": 534,
   "ok": true
  },
+ "ats:Continental": {
+  "at": "2026-12-31T04:56:15.093922+00:00",
+  "error": null,
+  "jobs": 100,
+  "ok": true
+ },
  "ats:Cox Automotive": {
-  "at": "2026-12-31T04:27:39.134716+00:00",
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://coxenterprises.wd1.myworkdayjobs.com/wday/cxs/coxenterprises/cox_external_careers/jobs",
+  "at": "2026-12-31T05:00:39.125359+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cox.wd1.myworkdayjobs.com/wday/cxs/cox/Cox_External_Career_Site_1/jobs",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Cummins": {
+  "at": "2026-12-31T04:56:15.093933+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
   "jobs": 0,
   "ok": false
  },
  "ats:Datadog": {
-  "at": "2026-12-31T04:28:13.524729+00:00",
+  "at": "2026-12-31T04:56:26.432674+00:00",
   "error": null,
   "jobs": 373,
   "ok": true
  },
  "ats:Dell Technologies": {
-  "at": "2026-12-31T04:28:06.110720+00:00",
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
+  "at": "2026-12-31T04:56:26.067046+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Denso": {
+  "at": "2026-12-31T04:56:15.093928+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Ford Motor Company": {
+  "at": "2026-12-31T04:56:15.093892+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
   "jobs": 0,
   "ok": false
  },
  "ats:General Motors": {
-  "at": "2026-12-31T04:27:39.134672+00:00",
+  "at": "2026-12-31T05:00:39.125349+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs",
   "jobs": 0,
   "ok": false
  },
+ "ats:GoDaddy": {
+  "at": "2026-12-31T04:56:26.432806+00:00",
+  "error": null,
+  "jobs": 0,
+  "ok": true
+ },
+ "ats:Goldman Sachs": {
+  "at": "2026-12-31T04:56:26.432670+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Hilton": {
+  "at": "2026-12-31T04:56:26.432779+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
  "ats:Honeywell": {
-  "at": "2026-12-31T04:28:12.967162+00:00",
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://honeywell.wd5.myworkdayjobs.com/wday/cxs/honeywell/Honeywell/jobs",
+  "at": "2026-12-31T04:56:26.432606+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
   "jobs": 0,
   "ok": false
  },
@@ -77,17 +167,53 @@
   "jobs": 0,
   "ok": false
  },
+ "ats:Hyundai Motor America": {
+  "at": "2026-12-31T04:56:15.093885+00:00",
+  "error": null,
+  "jobs": 20,
+  "ok": true
+ },
+ "ats:Infineon": {
+  "at": "2026-12-31T04:56:26.432746+00:00",
+  "error": null,
+  "jobs": 10,
+  "ok": true
+ },
  "ats:Intel": {
   "at": "2026-12-31T04:27:39.134751+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
   "jobs": 0,
   "ok": false
  },
+ "ats:JPMorgan Chase": {
+  "at": "2026-12-31T04:56:26.432666+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:John Deere": {
+  "at": "2026-12-31T04:56:20.153157+00:00",
+  "error": null,
+  "jobs": 10,
+  "ok": true
+ },
+ "ats:Lam Research": {
+  "at": "2026-12-31T04:56:26.432743+00:00",
+  "error": null,
+  "jobs": 10,
+  "ok": true
+ },
  "ats:Lucid Motors": {
-  "at": "2026-12-31T04:27:39.134703+00:00",
+  "at": "2026-12-31T04:56:15.093898+00:00",
   "error": null,
   "jobs": 618,
   "ok": true
+ },
+ "ats:Marriott": {
+  "at": "2026-12-31T04:56:26.432775+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
  },
  "ats:Mastercard": {
   "at": "2026-12-31T04:28:13.524705+00:00",
@@ -95,10 +221,28 @@
   "jobs": 0,
   "ok": false
  },
+ "ats:Mercedes-Benz USA": {
+  "at": "2026-12-31T04:56:15.093878+00:00",
+  "error": null,
+  "jobs": 0,
+  "ok": true
+ },
+ "ats:Microsoft": {
+  "at": "2026-12-31T04:56:26.067017+00:00",
+  "error": null,
+  "jobs": 10,
+  "ok": true
+ },
  "ats:MongoDB": {
-  "at": "2026-12-31T04:28:13.524776+00:00",
+  "at": "2026-12-31T04:56:26.432713+00:00",
   "error": null,
   "jobs": 430,
+  "ok": true
+ },
+ "ats:NBCUniversal": {
+  "at": "2026-12-31T04:56:26.432613+00:00",
+  "error": null,
+  "jobs": 100,
   "ok": true
  },
  "ats:NVIDIA": {
@@ -107,26 +251,68 @@
   "jobs": 0,
   "ok": false
  },
+ "ats:Netflix": {
+  "at": "2026-12-31T04:56:26.432624+00:00",
+  "error": null,
+  "jobs": 7,
+  "ok": true
+ },
+ "ats:Nissan North America": {
+  "at": "2026-12-31T05:00:39.125343+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://alliance.wd3.myworkdayjobs.com/wday/cxs/alliance/nissanjobs/jobs",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:ON Semiconductor": {
+  "at": "2026-12-31T04:56:26.432740+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
  "ats:Okta": {
-  "at": "2026-12-31T04:28:13.524758+00:00",
+  "at": "2026-12-31T04:56:26.432701+00:00",
   "error": null,
   "jobs": 307,
   "ok": true
  },
+ "ats:Oracle": {
+  "at": "2026-12-31T04:56:26.067040+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
  "ats:Palantir": {
-  "at": "2026-12-31T04:28:13.524786+00:00",
+  "at": "2026-12-31T04:56:26.432722+00:00",
   "error": null,
   "jobs": 315,
   "ok": true
  },
- "ats:Qualcomm": {
-  "at": "2026-12-31T04:28:06.110734+00:00",
-  "error": null,
+ "ats:Polaris": {
+  "at": "2026-12-31T05:00:39.125357+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://polaris.wd5.myworkdayjobs.com/wday/cxs/polaris/PolarisJobs/jobs",
   "jobs": 0,
+  "ok": false
+ },
+ "ats:Qualcomm": {
+  "at": "2026-12-31T04:56:26.432594+00:00",
+  "error": null,
+  "jobs": 10,
+  "ok": true
+ },
+ "ats:Red Bull": {
+  "at": "2026-12-31T04:56:26.432756+00:00",
+  "error": null,
+  "jobs": 100,
+  "ok": true
+ },
+ "ats:Renesas Electronics": {
+  "at": "2026-12-31T04:56:26.432791+00:00",
+  "error": null,
+  "jobs": 100,
   "ok": true
  },
  "ats:Rivian": {
-  "at": "2026-12-31T04:27:39.134694+00:00",
+  "at": "2026-12-31T05:00:39.125353+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rivian.wd1.myworkdayjobs.com/wday/cxs/rivian/careers/jobs",
   "jobs": 0,
   "ok": false
@@ -138,28 +324,88 @@
   "ok": true
  },
  "ats:Samsara": {
-  "at": "2026-12-31T04:27:39.134743+00:00",
+  "at": "2026-12-31T04:56:20.153177+00:00",
   "error": null,
   "jobs": 306,
   "ok": true
  },
- "ats:Spotify": {
-  "at": "2026-12-31T04:28:12.967190+00:00",
+ "ats:Samsung Semiconductor": {
+  "at": "2026-12-31T04:56:26.432730+00:00",
+  "error": null,
+  "jobs": 65,
+  "ok": true
+ },
+ "ats:ServiceNow": {
+  "at": "2026-12-31T04:56:26.432787+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
+ "ats:Sherwin-Williams": {
+  "at": "2026-12-31T04:56:26.432767+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Spotify": {
+  "at": "2026-12-31T04:56:26.432619+00:00",
+  "error": null,
+  "jobs": 0,
+  "ok": true
+ },
+ "ats:Starbucks": {
+  "at": "2026-12-31T04:56:26.432782+00:00",
+  "error": null,
+  "jobs": 10,
+  "ok": true
+ },
  "ats:Stripe": {
-  "at": "2026-12-31T04:28:12.967209+00:00",
+  "at": "2026-12-31T04:56:26.432642+00:00",
   "error": null,
   "jobs": 717,
   "ok": true
  },
+ "ats:Subaru of America": {
+  "at": "2026-12-31T04:56:15.093910+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Sundt": {
+  "at": "2026-12-31T04:56:26.432797+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Texas Instruments": {
+  "at": "2026-12-31T04:56:26.432735+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Toyota Motor North America": {
+  "at": "2026-12-31T05:00:39.125316+00:00",
+  "error": null,
+  "jobs": 20,
+  "ok": true
+ },
  "ats:Twilio": {
-  "at": "2026-12-31T04:28:13.524751+00:00",
+  "at": "2026-12-31T04:56:26.432694+00:00",
   "error": null,
   "jobs": 111,
   "ok": true
+ },
+ "ats:Uber": {
+  "at": "2026-12-31T04:56:26.432630+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
+ },
+ "ats:Vertiv": {
+  "at": "2026-12-31T04:56:26.432771+00:00",
+  "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'",
+  "jobs": 0,
+  "ok": false
  },
  "ats:Walmart": {
   "at": "2026-12-31T04:28:13.338948+00:00",
@@ -168,25 +414,25 @@
   "ok": false
  },
  "ats:Waymo": {
-  "at": "2026-12-31T04:27:39.134728+00:00",
+  "at": "2026-12-31T04:56:15.093938+00:00",
   "error": null,
   "jobs": 292,
   "ok": true
  },
  "discover": {
-  "at": "2026-12-31T04:26:53.923119+00:00",
+  "at": "2026-12-31T04:56:13.775416+00:00",
   "error": null,
-  "jobs": 7759,
+  "jobs": 6686,
   "ok": true
  },
  "discover_summary": {
   "error": null,
-  "jobs": 7759,
-  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 31 this run, 0 errors",
+  "jobs": 6686,
+  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 40 this run, 0 errors",
   "ok": true
  },
  "muse": {
-  "at": "2026-12-31T03:31:30.028429+00:00",
+  "at": "2026-12-31T04:56:53.817889+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
