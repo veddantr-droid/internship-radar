@@ -123,3 +123,146 @@
 - {name: Okta, tier: big, aliases: [okta], ats: greenhouse, slug: okta, verify: true}
 - {name: MongoDB, tier: big, aliases: [mongodb], ats: greenhouse, slug: mongodb, verify: true}
 - {name: Palantir, tier: big, aliases: [palantir], ats: lever, slug: palantir, verify: true}
+
+# ================= ADDED DEC 30, 2026: more industries Veddant asked for =================
+
+# ---------------- MOTORCYCLES AND MOBILITY ----------------
+- {name: "BMW Motorrad USA", tier: big, aliases: ["bmw motorrad"]}
+- {name: "Kawasaki", tier: big, aliases: ["kawasaki", "kawasaki motors"]}
+- {name: "Yamaha Motor", tier: big, aliases: ["yamaha", "yamaha motor"]}
+- {name: "Avis Budget Group", tier: big, aliases: ["avis budget group", "avis", "budget car rental"]}
+- {name: "Enterprise Mobility", tier: big, aliases: ["enterprise mobility", "enterprise rent a car", "enterprise holdings"]}
+- {name: "Hertz", tier: big, aliases: ["hertz"]}
+- {name: "NAPA / Genuine Parts", tier: big, aliases: ["napa auto parts", "genuine parts company"]}
+- {name: "Reynolds and Reynolds", tier: big, aliases: ["reynolds and reynolds"]}
+
+# ---------------- AIRLINES ----------------
+- {name: "Delta Air Lines", tier: big, aliases: ["delta air lines", "delta"]}
+- {name: "United Airlines", tier: big, aliases: ["united airlines"]}
+- {name: "American Airlines", tier: big, aliases: ["american airlines"]}
+- {name: "Southwest Airlines", tier: big, aliases: ["southwest airlines"]}
+- {name: "Alaska Airlines", tier: big, aliases: ["alaska airlines", "alaska air group"]}
+- {name: "JetBlue", tier: big, aliases: ["jetblue"]}
+- {name: "Emirates / Qatar / Singapore Airlines", tier: big, aliases: ["emirates", "qatar airways", "singapore airlines"]}
+
+# ---------------- AIRCRAFT AND AEROSPACE (commercial roles; posts needing clearance or US-person status are dropped automatically) ----------------
+- {name: "Boeing", tier: big, aliases: ["boeing"]}
+- {name: "Airbus", tier: big, aliases: ["airbus", "airbus americas"]}
+- {name: "GE Aerospace", tier: big, aliases: ["ge aerospace"]}
+- {name: "Rolls-Royce", tier: big, aliases: ["rolls royce north america", "rolls royce"]}
+- {name: "Embraer", tier: big, aliases: ["embraer"]}
+- {name: "Textron Aviation", tier: big, aliases: ["textron aviation", "textron"]}
+- {name: "Gulfstream", tier: big, aliases: ["gulfstream"]}
+- {name: "Pratt & Whitney / RTX", tier: big, aliases: ["pratt whitney", "rtx", "collins aerospace"]}
+- {name: "Safran", tier: big, aliases: ["safran"]}
+- {name: "AAR", tier: big, aliases: ["aar", "aar corp"]}
+- {name: "Joby Aviation", tier: big, aliases: ["joby aviation"]}
+- {name: "Archer Aviation", tier: big, aliases: ["archer aviation"]}
+- {name: "Planet", tier: big, aliases: ["planet", "planet labs"]}
+- {name: "NASA JPL", tier: big, aliases: ["jet propulsion laboratory", "nasa jpl", "jpl"]}
+
+# ---------------- SEMICONDUCTORS ----------------
+- {name: "TSMC", tier: big, aliases: ["tsmc", "taiwan semiconductor"]}
+- {name: "Samsung Semiconductor", tier: big, aliases: ["samsung semiconductor", "samsung electronics america", "samsung"]}
+- {name: "Micron", tier: big, aliases: ["micron", "micron technology"]}
+- {name: "Texas Instruments", tier: big, aliases: ["texas instruments"]}
+- {name: "Broadcom", tier: big, aliases: ["broadcom"]}
+- {name: "Marvell", tier: big, aliases: ["marvell", "marvell technology"]}
+- {name: "NXP", tier: big, aliases: ["nxp", "nxp semiconductors"]}
+- {name: "Analog Devices", tier: big, aliases: ["analog devices"]}
+- {name: "Microchip", tier: big, aliases: ["microchip technology", "microchip"]}
+- {name: "ON Semiconductor", tier: big, aliases: ["onsemi", "on semiconductor"]}
+- {name: "Lam Research", tier: big, aliases: ["lam research"]}
+- {name: "KLA", tier: big, aliases: ["kla"]}
+- {name: "Arm", tier: big, aliases: ["arm", "arm holdings"]}
+- {name: "GlobalFoundries", tier: big, aliases: ["globalfoundries"]}
+- {name: "Infineon", tier: big, aliases: ["infineon"]}
+- {name: "Skyworks", tier: big, aliases: ["skyworks"]}
+- {name: "Synopsys", tier: big, aliases: ["synopsys"]}
+- {name: "Cadence", tier: big, aliases: ["cadence design systems", "cadence"]}
+- {name: "Amkor", tier: big, aliases: ["amkor", "amkor technology"]}
+- {name: "Ambiq", tier: big, aliases: ["ambiq"]}
+
+# ---------------- LUXURY, DESIGNER AND MODERN BRANDS ----------------
+- {name: "LVMH", tier: big, aliases: ["lvmh", "louis vuitton", "moet hennessy", "dior", "sephora", "tiffany co", "tiffany"]}
+- {name: "Kering", tier: big, aliases: ["kering", "gucci", "saint laurent", "balenciaga"]}
+- {name: "Richemont", tier: big, aliases: ["richemont", "cartier", "van cleef arpels"]}
+- {name: "Chanel", tier: big, aliases: ["chanel"]}
+- {name: "Hermes", tier: big, aliases: ["hermes"]}
+- {name: "Prada", tier: big, aliases: ["prada"]}
+- {name: "Ralph Lauren", tier: big, aliases: ["ralph lauren"]}
+- {name: "Tapestry", tier: big, aliases: ["tapestry", "coach", "kate spade"]}
+- {name: "Capri", tier: big, aliases: ["capri holdings", "michael kors", "versace"]}
+- {name: "PVH", tier: big, aliases: ["pvh", "calvin klein", "tommy hilfiger"]}
+- {name: "Lululemon", tier: big, aliases: ["lululemon"]}
+- {name: "Adidas", tier: big, aliases: ["adidas"]}
+- {name: "Puma", tier: big, aliases: ["puma"]}
+- {name: "On Running", tier: big, aliases: ["on running"]}
+- {name: "Patagonia", tier: big, aliases: ["patagonia"]}
+- {name: "Red Bull", tier: big, aliases: ["red bull"]}
+- {name: "Fanatics", tier: big, aliases: ["fanatics"]}
+- {name: "Peloton", tier: big, aliases: ["peloton"]}
+- {name: "Dyson", tier: big, aliases: ["dyson"]}
+
+# ---------------- TOP BANKS AND FINANCE ----------------
+- {name: "Bank of America", tier: big, aliases: ["bank of america"]}
+- {name: "Citi", tier: big, aliases: ["citi", "citigroup", "citibank"]}
+- {name: "Wells Fargo", tier: big, aliases: ["wells fargo"]}
+- {name: "Morgan Stanley", tier: big, aliases: ["morgan stanley"]}
+- {name: "Capital One", tier: big, aliases: ["capital one"]}
+- {name: "U.S. Bank", tier: big, aliases: ["u s bank", "us bank"]}
+- {name: "PNC", tier: big, aliases: ["pnc", "pnc financial"]}
+- {name: "Truist", tier: big, aliases: ["truist"]}
+- {name: "BMO", tier: big, aliases: ["bmo", "bmo u s"]}
+- {name: "Barclays", tier: big, aliases: ["barclays"]}
+- {name: "HSBC", tier: big, aliases: ["hsbc"]}
+- {name: "Deutsche Bank", tier: big, aliases: ["deutsche bank"]}
+- {name: "UBS", tier: big, aliases: ["ubs"]}
+- {name: "BNY", tier: big, aliases: ["bny", "bny mellon"]}
+- {name: "Charles Schwab", tier: big, aliases: ["charles schwab", "schwab"]}
+- {name: "Fidelity", tier: big, aliases: ["fidelity", "fidelity investments"]}
+- {name: "BlackRock", tier: big, aliases: ["blackrock"]}
+- {name: "TransUnion", tier: big, aliases: ["transunion"]}
+
+# ---------------- MORE FORTUNE 500 ----------------
+- {name: "Target", tier: big, aliases: ["target"]}
+- {name: "Costco", tier: big, aliases: ["costco"]}
+- {name: "Home Depot", tier: big, aliases: ["the home depot", "home depot"]}
+- {name: "Lowe's", tier: big, aliases: ["lowe s", "lowes"]}
+- {name: "CVS Health", tier: big, aliases: ["cvs health", "cvs"]}
+- {name: "Kroger", tier: big, aliases: ["kroger"]}
+- {name: "Johnson & Johnson", tier: big, aliases: ["johnson johnson", "j j"]}
+- {name: "PepsiCo Frito-Lay", tier: big, aliases: ["frito lay"]}
+- {name: "Mondelez", tier: big, aliases: ["mondelez"]}
+- {name: "Kraft Heinz", tier: big, aliases: ["kraft heinz"]}
+- {name: "General Mills", tier: big, aliases: ["general mills"]}
+- {name: "Kellanova", tier: big, aliases: ["kellanova", "kellogg"]}
+- {name: "Colgate-Palmolive", tier: big, aliases: ["colgate palmolive", "colgate"]}
+- {name: "Kimberly-Clark", tier: big, aliases: ["kimberly clark"]}
+- {name: "Mars", tier: big, aliases: ["mars", "mars inc"]}
+- {name: "Anheuser-Busch", tier: big, aliases: ["anheuser busch", "ab inbev"]}
+- {name: "Constellation Brands", tier: big, aliases: ["constellation brands"]}
+- {name: "Sherwin-Williams", tier: big, aliases: ["sherwin williams"]}
+- {name: "Mohawk Industries", tier: big, aliases: ["mohawk industries"]}
+- {name: "Vertiv", tier: big, aliases: ["vertiv"]}
+- {name: "Motorola Solutions", tier: big, aliases: ["motorola solutions"]}
+- {name: "CDW", tier: big, aliases: ["cdw"]}
+- {name: "Verizon", tier: big, aliases: ["verizon"]}
+- {name: "AT&T", tier: big, aliases: ["at t", "att"]}
+- {name: "T-Mobile", tier: big, aliases: ["t mobile"]}
+- {name: "FedEx", tier: big, aliases: ["fedex"]}
+- {name: "UPS", tier: big, aliases: ["ups", "united parcel service"]}
+- {name: "Marriott", tier: big, aliases: ["marriott"]}
+- {name: "Hilton", tier: big, aliases: ["hilton"]}
+- {name: "Starbucks", tier: big, aliases: ["starbucks"]}
+- {name: "McDonald's", tier: big, aliases: ["mcdonald s", "mcdonalds"]}
+- {name: "Lenovo", tier: big, aliases: ["lenovo"]}
+- {name: "Shell", tier: big, aliases: ["shell"]}
+- {name: "ExxonMobil", tier: big, aliases: ["exxonmobil", "exxon mobil"]}
+- {name: "Chevron", tier: big, aliases: ["chevron"]}
+- {name: "Medtronic", tier: big, aliases: ["medtronic"]}
+- {name: "Avnet", tier: big, aliases: ["avnet"]}
+- {name: "Banner Health", tier: big, aliases: ["banner health"]}
+- {name: "Intuit", tier: big, aliases: ["intuit"]}
+- {name: "ServiceNow", tier: big, aliases: ["servicenow"]}
+- {name: "Workday", tier: big, aliases: ["workday"]}
