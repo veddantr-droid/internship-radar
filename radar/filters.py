@@ -53,6 +53,7 @@ class Evaluator:
         self.groups = [(name, g["cpt_fit"], c(g["patterns"])) for name, g in cfg["role_groups"].items()]
         self.interest = {name: g.get("interest_bonus", 0) for name, g in cfg["role_groups"].items()}
         self.hard = c(cfg.get("hard_exclude", []))
+        self.skip_companies = c(cfg.get("exclude_companies", []))
         self.exclude = c(cfg["exclude_title"])
         self.strong = c(cfg["strong_override"])
         self.drop_desc = c(cfg["drop_description"])
@@ -80,6 +81,8 @@ class Evaluator:
 
         if not INTERN_RE.search(title) and not INTERN_RE.search(blob_terms):
             return False
+        if any(p.search(job.company or "") for p in self.skip_companies):
+            return False   # employers Veddant does not want (e.g. ASU jobs)
 
         # term check (available May-Dec 2027)
         explicit_2027 = any(t in text for t in self.prefer_terms)
