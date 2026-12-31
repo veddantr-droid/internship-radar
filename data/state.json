@@ -10,6 +10,7 @@
   "Anthropic",
   "Aptiv",
   "Asana",
+  "AutoNation",
   "Away",
   "Axon",
   "BMW Group",
@@ -21,6 +22,7 @@
   "CarGurus",
   "CarMax",
   "Carvana",
+  "Caterpillar",
   "ChargePoint",
   "Chime",
   "Cloudflare",
@@ -28,6 +30,7 @@
   "Continental",
   "Cox Automotive",
   "Cummins",
+  "Daimler Truck North America",
   "Databricks",
   "Datadog",
   "Dell Technologies",
@@ -41,6 +44,7 @@
   "Faire",
   "Figma",
   "Ford Motor Company",
+  "General Motors",
   "Geotab",
   "Glossier",
   "Goldman Sachs",
@@ -76,6 +80,7 @@
   "On",
   "OpenAI",
   "Oracle",
+  "Oshkosh",
   "Palantir",
   "Peloton",
   "Perplexity",
@@ -94,6 +99,7 @@
   "Riot Games",
   "Robinhood",
   "Roblox",
+  "Salesforce",
   "Samsara",
   "Samsung Semiconductor",
   "Scale AI",
@@ -125,19 +131,25 @@
   "e.l.f. Beauty"
  ],
  "last_run": {
-  "adzuna": 1798702384.1658273,
-  "ats": 1798705742.903334,
-  "muse": 1798702384.1658273,
-  "simplify": 1798705742.903334
+  "adzuna": 1798708595.417968,
+  "ats": 1798708595.417968,
+  "muse": 1798708595.417968,
+  "simplify": 1798708595.417968
  },
  "workday_last": {
   "Aptiv": 1798694711.4551222,
+  "AutoNation": 1798708595.417968,
   "BorgWarner": 1798702384.1658273,
   "CarMax": 1798694711.4551222,
+  "Caterpillar": 1798708595.417968,
   "Cox Automotive": 1798694711.4551222,
+  "Daimler Truck North America": 1798708595.417968,
+  "General Motors": 1798708595.417968,
   "Magna": 1798694711.4551222,
+  "Oshkosh": 1798708595.417968,
   "Polaris": 1798702384.1658273,
   "Rivian": 1798694711.4551222,
+  "Salesforce": 1798708595.417968,
   "Toyota Motor North America": 1798692973.155392
  }
 }
