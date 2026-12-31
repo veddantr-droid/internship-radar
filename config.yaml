@@ -75,3 +75,12 @@ adzuna_countries: [us, sg, gb, de, nl, ch, fr, in]
 # Workday career sites are read one at a time (they rate-limit shared GitHub addresses)
 workday_budget_seconds: 240
 workday_gap_seconds: 2
+
+# Employers to leave out entirely (Veddant, 2026-12-31: no ASU jobs)
+exclude_companies:
+  - '^\s*ASU\b'
+  - 'arizona state university'
+  - 'asu enterprise partners'
+  - 'asu foundation'
+# Drop any job whose real posting date (from the company site) is older than this.
+max_age_hours: 30
