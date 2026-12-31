@@ -64,7 +64,10 @@ def write_live(path, live, max_age_hours=30):
     keyf = lambda r: (r.get("apply_link") or "").split("?")[0]
     rows = {keyf(r): r for r in read_rows(path) if age(r) <= max_age_hours}
     for r in live.values():
-        rows[keyf(r)] = r
+        k = keyf(r)
+        if k in rows and rows[k].get("posted_utc", "") and rows[k]["posted_utc"] < r["posted_utc"]:
+            r = dict(r, posted_utc=rows[k]["posted_utc"])   # "Posted Today" has no time: keep when we first saw it
+        rows[k] = r
     out = sorted((r for r in rows.values() if age(r) <= max_age_hours), key=lambda r: r["posted_utc"], reverse=True)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as f:
