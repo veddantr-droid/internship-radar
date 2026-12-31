@@ -71,3 +71,7 @@ regions:
   other:  {bonus: 0,  cpt: false}
 include_regions: [us, asia, europe]  # add "other" to see every country
 adzuna_countries: [us, sg, gb, de, nl, ch, fr, in]
+
+# Workday career sites are read one at a time (they rate-limit shared GitHub addresses)
+workday_budget_seconds: 240
+workday_gap_seconds: 2

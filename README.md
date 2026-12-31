@@ -25,5 +25,8 @@ internship appears. Runs free on GitHub Actions. It never applies for you.
 
 ## Limits
 - GitHub scheduled runs can be 5-20 minutes late. Job boards (Adzuna, Muse) refresh hourly by design to respect free limits.
-- Companies with no public feed (BMW, Tesla, Siemens, etc.) are caught through the job boards by name, which is slower. Set a LinkedIn alert for those.
+- About 170 companies are read straight from their own career sites (Workday, Oracle, Eightfold, SuccessFactors, Greenhouse, Lever, SmartRecruiters, Amazon), so a new posting reaches you within 10-30 minutes, usually days before LinkedIn.
+- Workday sites are read one at a time in rotation (they block fast readers), so each one is checked about every 20-30 minutes.
+- A company feed read for the first time is saved quietly; you only get alerts for postings that appear after that.
+- Companies with no public feed (Tesla, Apple, Google, Meta, IBM, Siemens, Delta, etc.) are still caught through job boards by name, which is slower. Set a LinkedIn or company job alert for those.
 - Respect each site's terms: this bot only reads public job feeds and APIs.
