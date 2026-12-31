@@ -1,5 +1,5 @@
 #!/bin/bash
-# Installs the Internship Radar Workday checker on this Mac (runs every 15 minutes while the Mac is awake).
+# Installs the Internship Radar Workday checker on this Mac (runs every 30 minutes while the Mac is awake).
 # Remove it any time with:  launchctl unload ~/Library/LaunchAgents/com.veddant.internshipradar.plist && rm -rf ~/.internship-radar ~/Library/LaunchAgents/com.veddant.internshipradar.plist
 set -e
 DIR="$HOME/.internship-radar"
@@ -29,7 +29,7 @@ cat > "$PLIST" <<EOF
 <plist version="1.0"><dict>
   <key>Label</key><string>com.veddant.internshipradar</string>
   <key>ProgramArguments</key><array><string>/usr/bin/python3</string><string>$DIR/wd_check.py</string></array>
-  <key>StartInterval</key><integer>900</integer>
+  <key>StartInterval</key><integer>1800</integer>
   <key>RunAtLoad</key><true/>
   <key>StandardOutPath</key><string>$DIR/launchd.log</string>
   <key>StandardErrorPath</key><string>$DIR/launchd.log</string>
@@ -40,4 +40,4 @@ launchctl unload "$PLIST" 2>/dev/null || true
 launchctl load "$PLIST"
 echo ""
 echo "Installed. The first check runs now and saves what is already open quietly (takes about 4 minutes)."
-echo "After that you get a push for each new Workday internship. Progress: cat ~/.internship-radar/log.txt"
+echo "After that it checks every 30 minutes; you get a notification for each new Workday internship. Progress: cat ~/.internship-radar/log.txt"

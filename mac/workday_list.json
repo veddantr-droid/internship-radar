@@ -22,13 +22,6 @@
    "tier": "automotive"
   },
   {
-   "name": "Rivian",
-   "tenant": "rivian",
-   "wd": "wd1",
-   "site": "careers",
-   "tier": "automotive"
-  },
-  {
    "name": "Polaris",
    "tenant": "polaris",
    "wd": "wd5",

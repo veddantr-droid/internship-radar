@@ -2,7 +2,7 @@
 """Internship Radar, Mac part: checks Workday career sites (GM, Toyota, Nissan, NVIDIA, Boeing, banks...) from this Mac.
 Workday blocks GitHub's servers, but answers a normal home connection. Runs every 15 minutes through launchd.
 Uses only Python's standard library. Never applies to anything."""
-import csv, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import csv, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 HOME = os.path.expanduser("~/.internship-radar")
@@ -26,6 +26,18 @@ def http(url, body=None):
                                                           "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=25) as r:
         return json.loads(r.read().decode())
+
+
+def slow_retry(fn, co):
+    """When Workday says 'too many requests', wait as long as it asks (or 60 s) and try once more."""
+    try:
+        return fn(co)
+    except urllib.error.HTTPError as e:
+        if e.code != 429:
+            raise
+        wait = e.headers.get("Retry-After", "")
+        time.sleep(min(int(wait), 120) if wait.isdigit() else 60)
+        return fn(co)
 
 
 def posted(text):
@@ -94,11 +106,9 @@ def main():
     fresh, ok, fail = [], 0, 0
     for co in rules["companies"]:
         try:
-            jobs = check(co); ok += 1
+            jobs = slow_retry(check, co); ok += 1
         except Exception as e:
             fail += 1; log(f"{co['name']}: {type(e).__name__} {str(e)[:80]}")
-            if "429" in str(e):
-                time.sleep(10)
             continue
         for row in jobs:
             company, title, loc, url, when = row
@@ -107,7 +117,7 @@ def main():
                 continue
             seen[key] = datetime.now().isoformat(timespec="minutes")
             fresh.append(row)
-        time.sleep(1.5)
+        time.sleep(6)   # one company every few seconds, well under Workday's limits
     # Arizona and posted-today first
     fresh.sort(key=lambda r: (not AZ.search(r[2] or ""), "today" not in (r[4] or "").lower()))
     new_file = not os.path.exists(CSV)
