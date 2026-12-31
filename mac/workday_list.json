@@ -775,13 +775,6 @@
    "tier": "arizona"
   },
   {
-   "name": "Arizona State University",
-   "tenant": "asuep",
-   "wd": "wd5",
-   "site": "ASUEP",
-   "tier": "arizona"
-  },
-  {
    "name": "Highmark Health",
    "tenant": "highmarkhealth",
    "wd": "wd1",
