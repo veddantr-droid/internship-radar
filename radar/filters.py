@@ -22,6 +22,39 @@ OTHER_RE = re.compile(r"\b(canada|toronto|vancouver|mexico|brazil|australia|sydn
                       r"argentina|chile|colombia)\b", re.I)
 
 
+def posted_age_hours(posted):
+    """Hours since a job was posted, or None when the source gave no usable date."""
+    t = (posted or "").strip()
+    if not t:
+        return None
+    now = datetime.now(timezone.utc)
+    low = t.lower()
+    if "today" in low or "just posted" in low:
+        return 0.0
+    if "yesterday" in low:
+        return 24.0
+    m = re.search(r"(\d+)\+?\s*(hour|day|week|month)", low)
+    if m:
+        n = int(m.group(1)); unit = m.group(2)
+        return n * {"hour": 1, "day": 24, "week": 168, "month": 720}[unit]
+    if re.fullmatch(r"\d{10,13}", t):
+        ts = int(t) / (1000 if len(t) == 13 else 1)
+        return (now - datetime.fromtimestamp(ts, tz=timezone.utc)).total_seconds() / 3600
+    for fmt in ("%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%M:%SZ",
+                "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d", "%B %d, %Y", "%b %d, %Y", "%d %B %Y", "%m/%d/%Y",
+                "%a, %d %b %Y %H:%M:%S %Z", "%a, %d %b %Y %H:%M:%S %z"):
+        try:
+            d = datetime.strptime(t.replace("Z", "+0000") if "%z" in fmt and t.endswith("Z") else t, fmt)
+        except ValueError:
+            continue
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        if "%H" not in fmt:   # a date with no time: count from the end of that day
+            d = d.replace(hour=23, minute=59)
+        return max(0.0, (now - d).total_seconds() / 3600)
+    return None
+
+
 AZ_RE = re.compile(r"(,\s*AZ\b)|\b(arizona|phoenix|tempe|chandler|scottsdale|mesa|gilbert|tucson|glendale, az)\b", re.I)
 
 
@@ -54,6 +87,7 @@ class Evaluator:
         self.interest = {name: g.get("interest_bonus", 0) for name, g in cfg["role_groups"].items()}
         self.hard = c(cfg.get("hard_exclude", []))
         self.skip_companies = c(cfg.get("exclude_companies", []))
+        self.max_age_hours = float(cfg.get("max_age_hours", 30))
         self.exclude = c(cfg["exclude_title"])
         self.strong = c(cfg["strong_override"])
         self.drop_desc = c(cfg["drop_description"])
@@ -83,6 +117,9 @@ class Evaluator:
             return False
         if any(p.search(job.company or "") for p in self.skip_companies):
             return False   # employers Veddant does not want (e.g. ASU jobs)
+        age = posted_age_hours(job.posted)
+        if age is not None and age > self.max_age_hours:
+            return False   # only jobs posted in the last day; old reposts are dropped
 
         # term check (available May-Dec 2027)
         explicit_2027 = any(t in text for t in self.prefer_terms)
