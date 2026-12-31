@@ -115,6 +115,9 @@ def main():
             key = f"{company}|{title}|{loc}".lower()
             if key in seen or not keep(title, rules):
                 continue
+            t = (when or "").lower()
+            if not ("today" in t or "yesterday" in t):
+                continue   # only jobs posted in the last day
             seen[key] = datetime.now().isoformat(timespec="minutes")
             fresh.append(row)
         time.sleep(6)   # one company every few seconds, well under Workday's limits
