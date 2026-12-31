@@ -15,6 +15,7 @@
   "BMW Group",
   "BNY",
   "Bird",
+  "BorgWarner",
   "Bosch",
   "Brex",
   "CarGurus",
@@ -80,6 +81,7 @@
   "Perplexity",
   "Pinterest",
   "Plaid",
+  "Polaris",
   "Qualcomm",
   "Quince",
   "Ramp",
@@ -123,16 +125,18 @@
   "e.l.f. Beauty"
  ],
  "last_run": {
-  "adzuna": 1798697825.4310377,
-  "ats": 1798697825.4310377,
-  "muse": 1798697825.4310377,
-  "simplify": 1798697825.4310377
+  "adzuna": 1798702384.1658273,
+  "ats": 1798702384.1658273,
+  "muse": 1798702384.1658273,
+  "simplify": 1798702384.1658273
  },
  "workday_last": {
   "Aptiv": 1798694711.4551222,
+  "BorgWarner": 1798702384.1658273,
   "CarMax": 1798694711.4551222,
   "Cox Automotive": 1798694711.4551222,
   "Magna": 1798694711.4551222,
+  "Polaris": 1798702384.1658273,
   "Rivian": 1798694711.4551222,
   "Toyota Motor North America": 1798692973.155392
  }
