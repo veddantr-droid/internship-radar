@@ -1,6 +1,8 @@
 {
  "known_feeds": [
   "3M",
+  "ASML",
+  "Accenture",
   "Adobe",
   "Affirm",
   "Airbnb",
@@ -98,6 +100,7 @@
   "NVIDIA",
   "Netflix",
   "Nike",
+  "Nissan North America",
   "Notion",
   "Nuro",
   "ON Semiconductor",
@@ -172,13 +175,15 @@
   "e.l.f. Beauty"
  ],
  "last_run": {
-  "adzuna": 1798787742.538717,
-  "ats": 1798787742.538717,
-  "muse": 1798787742.538717,
-  "simplify": 1798787742.538717
+  "adzuna": 1798791621.7410161,
+  "ats": 1798791621.7410161,
+  "muse": 1798791621.7410161,
+  "simplify": 1798791621.7410161
  },
  "workday_last": {
   "3M": 1798729683.833889,
+  "ASML": 1798791621.7410161,
+  "Accenture": 1798791621.7410161,
   "Adobe": 1798729683.833889,
   "Analog Devices": 1798729683.833889,
   "Applied Materials": 1798729683.833889,
@@ -215,6 +220,7 @@
   "NAPA / Genuine Parts": 1798729683.833889,
   "NVIDIA": 1798729683.833889,
   "Nike": 1798729683.833889,
+  "Nissan North America": 1798791621.7410161,
   "Oshkosh": 1798708595.417968,
   "PNC": 1798729683.833889,
   "Polaris": 1798702384.1658273,
