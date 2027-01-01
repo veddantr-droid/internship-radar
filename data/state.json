@@ -88,6 +88,7 @@
   "Marriott",
   "Marvell",
   "Mastercard",
+  "Michelin",
   "Microchip",
   "Micron",
   "Microsoft",
@@ -176,9 +177,9 @@
  ],
  "last_run": {
   "adzuna": 1798797209.914707,
-  "ats": 1798797209.914707,
+  "ats": 1798799918.5742881,
   "muse": 1798797209.914707,
-  "simplify": 1798797209.914707
+  "simplify": 1798799918.5742881
  },
  "workday_last": {
   "3M": 1798729683.833889,
@@ -214,6 +215,7 @@
   "Magna": 1798694711.4551222,
   "Marvell": 1798729683.833889,
   "Mastercard": 1798729683.833889,
+  "Michelin": 1798799918.5742881,
   "Microchip": 1798729683.833889,
   "Micron": 1798729683.833889,
   "Morgan Stanley": 1798729683.833889,
