@@ -57,6 +57,7 @@
   "DoorDash",
   "Dropbox",
   "Duolingo",
+  "Dyson",
   "Epic Games",
   "Everlane",
   "Faire",
@@ -183,9 +184,9 @@
  ],
  "last_run": {
   "adzuna": 1798878454.4622498,
-  "ats": 1798878454.4622498,
+  "ats": 1798880998.364057,
   "muse": 1798878454.4622498,
-  "simplify": 1798878454.4622498
+  "simplify": 1798880998.364057
  },
  "workday_last": {
   "3M": 1798729683.833889,
@@ -213,6 +214,7 @@
   "Cox Automotive": 1798694711.4551222,
   "Daimler Truck North America": 1798708595.417968,
   "Deutsche Bank": 1798847940.9496727,
+  "Dyson": 1798880998.364057,
   "GE / GE Vernova": 1798729683.833889,
   "GE Aerospace": 1798729683.833889,
   "General Motors": 1798708595.417968,
