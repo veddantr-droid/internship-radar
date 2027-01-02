@@ -30,31 +30,31 @@
   "ok": true
  },
  "ats:Airbnb": {
-  "at": "2027-01-01T23:28:03.143486+00:00",
+  "at": "2027-01-01T23:59:15.789100+00:00",
   "error": null,
   "jobs": 197,
   "ok": true
  },
  "ats:Airbus": {
-  "at": "2027-01-01T23:28:37.075761+00:00",
+  "at": "2027-01-02T00:00:19.529466+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Amazon": {
-  "at": "2027-01-01T23:27:55.101647+00:00",
+  "at": "2027-01-01T23:59:15.498260+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
  },
  "ats:Ambiq": {
-  "at": "2027-01-01T23:28:03.143614+00:00",
+  "at": "2027-01-01T23:59:15.789237+00:00",
   "error": null,
   "jobs": 42,
   "ok": true
  },
  "ats:American Express": {
-  "at": "2027-01-01T23:28:03.143508+00:00",
+  "at": "2027-01-01T23:59:15.789130+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -90,19 +90,19 @@
   "ok": true
  },
  "ats:Axon": {
-  "at": "2027-01-01T23:28:03.486695+00:00",
+  "at": "2027-01-01T23:59:15.789303+00:00",
   "error": null,
   "jobs": 2,
   "ok": true
  },
  "ats:BMW Group": {
-  "at": "2027-01-01T23:27:50.095766+00:00",
+  "at": "2027-01-01T23:59:02.825816+00:00",
   "error": null,
   "jobs": 20,
   "ok": true
  },
  "ats:BNY": {
-  "at": "2027-01-01T23:28:03.143626+00:00",
+  "at": "2027-01-01T23:59:15.789248+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -114,10 +114,10 @@
   "ok": true
  },
  "ats:Barclays": {
-  "at": "2026-12-31T15:12:04.718854+00:00",
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
-  "jobs": 0,
-  "ok": false
+  "at": "2027-01-02T00:00:19.529479+00:00",
+  "error": null,
+  "jobs": 20,
+  "ok": true
  },
  "ats:BlackRock": {
   "at": "2026-12-31T15:12:04.718858+00:00",
@@ -138,7 +138,7 @@
   "ok": true
  },
  "ats:Bosch": {
-  "at": "2027-01-01T23:27:50.095846+00:00",
+  "at": "2027-01-01T23:59:03.021073+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -168,13 +168,13 @@
   "ok": true
  },
  "ats:Chanel": {
-  "at": "2027-01-01T21:54:12.701928+00:00",
+  "at": "2027-01-02T00:00:19.529474+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cc.wd3.myworkdayjobs.com/wday/cxs/cc/ChanelCareers/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:ChargePoint": {
-  "at": "2027-01-01T23:27:55.101622+00:00",
+  "at": "2027-01-01T23:59:08.451040+00:00",
   "error": null,
   "jobs": 33,
   "ok": true
@@ -192,13 +192,13 @@
   "ok": true
  },
  "ats:Citizens Financial Group": {
-  "at": "2027-01-01T23:28:03.486684+00:00",
+  "at": "2027-01-01T23:59:15.789294+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Cloudflare": {
-  "at": "2027-01-01T23:28:03.143537+00:00",
+  "at": "2027-01-01T23:59:15.789155+00:00",
   "error": null,
   "jobs": 531,
   "ok": true
@@ -210,7 +210,7 @@
   "ok": true
  },
  "ats:Continental": {
-  "at": "2027-01-01T23:27:50.095856+00:00",
+  "at": "2027-01-01T23:59:03.021080+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -222,7 +222,7 @@
   "ok": true
  },
  "ats:Cummins": {
-  "at": "2027-01-01T23:27:50.095873+00:00",
+  "at": "2027-01-01T23:59:03.021093+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -234,37 +234,37 @@
   "ok": true
  },
  "ats:Datadog": {
-  "at": "2027-01-01T23:28:03.143527+00:00",
+  "at": "2027-01-01T23:59:15.789146+00:00",
   "error": null,
   "jobs": 373,
   "ok": true
  },
  "ats:Dell Technologies": {
-  "at": "2027-01-01T23:27:55.101662+00:00",
+  "at": "2027-01-01T23:59:15.498283+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Denso": {
-  "at": "2027-01-01T23:27:50.095865+00:00",
+  "at": "2027-01-01T23:59:03.021087+00:00",
   "error": null,
   "jobs": 45,
   "ok": true
  },
  "ats:Deutsche Bank": {
-  "at": "2026-12-31T15:12:04.718856+00:00",
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
-  "jobs": 0,
-  "ok": false
+  "at": "2027-01-02T00:00:19.529483+00:00",
+  "error": null,
+  "jobs": 20,
+  "ok": true
  },
  "ats:Dyson": {
-  "at": "2027-01-01T21:54:12.701941+00:00",
+  "at": "2027-01-02T00:00:19.529477+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dyson.wd3.myworkdayjobs.com/wday/cxs/dyson/dyson_careers/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Ford Motor Company": {
-  "at": "2027-01-01T23:27:50.095807+00:00",
+  "at": "2027-01-01T23:59:03.021022+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -300,25 +300,31 @@
   "ok": true
  },
  "ats:GoDaddy": {
-  "at": "2027-01-01T23:28:03.486690+00:00",
+  "at": "2027-01-01T23:59:15.789298+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Goldman Sachs": {
-  "at": "2027-01-01T23:28:03.143521+00:00",
+  "at": "2027-01-01T23:59:15.789141+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Hilton": {
-  "at": "2027-01-01T23:28:03.143649+00:00",
+  "at": "2027-01-01T23:59:15.789268+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
+ "ats:Home Depot": {
+  "at": "2027-01-02T00:00:19.529489+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/careerdepot/jobs",
+  "jobs": 0,
+  "ok": false
+ },
  "ats:Honeywell": {
-  "at": "2027-01-01T23:28:03.143450+00:00",
+  "at": "2027-01-01T23:59:15.789064+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -330,13 +336,13 @@
   "ok": false
  },
  "ats:Hyundai Motor America": {
-  "at": "2027-01-01T23:27:50.095798+00:00",
+  "at": "2027-01-01T23:59:02.825861+00:00",
   "error": null,
   "jobs": 20,
   "ok": true
  },
  "ats:Infineon": {
-  "at": "2027-01-01T23:28:03.143609+00:00",
+  "at": "2027-01-01T23:59:15.789232+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
@@ -348,13 +354,13 @@
   "ok": true
  },
  "ats:JPMorgan Chase": {
-  "at": "2027-01-01T23:28:03.143514+00:00",
+  "at": "2027-01-01T23:59:15.789135+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:John Deere": {
-  "at": "2027-01-01T23:27:55.101603+00:00",
+  "at": "2027-01-01T23:59:08.451024+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
@@ -366,7 +372,7 @@
   "ok": true
  },
  "ats:Lam Research": {
-  "at": "2027-01-01T23:28:03.143605+00:00",
+  "at": "2027-01-01T23:59:15.789228+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
@@ -378,7 +384,7 @@
   "ok": false
  },
  "ats:Lucid Motors": {
-  "at": "2027-01-01T23:27:50.095818+00:00",
+  "at": "2027-01-01T23:59:03.021047+00:00",
   "error": null,
   "jobs": 617,
   "ok": true
@@ -390,7 +396,7 @@
   "ok": true
  },
  "ats:Marriott": {
-  "at": "2027-01-01T23:28:03.143644+00:00",
+  "at": "2027-01-01T23:59:15.789264+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -408,7 +414,7 @@
   "ok": true
  },
  "ats:Mercedes-Benz USA": {
-  "at": "2027-01-01T23:27:50.095788+00:00",
+  "at": "2027-01-01T23:59:02.825854+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
@@ -432,13 +438,13 @@
   "ok": true
  },
  "ats:Microsoft": {
-  "at": "2027-01-01T23:27:55.101640+00:00",
+  "at": "2027-01-01T23:59:15.498244+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
  },
  "ats:MongoDB": {
-  "at": "2027-01-01T23:28:03.143563+00:00",
+  "at": "2027-01-01T23:59:15.789188+00:00",
   "error": null,
   "jobs": 426,
   "ok": true
@@ -456,7 +462,7 @@
   "ok": true
  },
  "ats:NBCUniversal": {
-  "at": "2027-01-01T23:28:03.143458+00:00",
+  "at": "2027-01-01T23:59:15.789073+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -468,13 +474,13 @@
   "ok": true
  },
  "ats:NXP": {
-  "at": "2027-01-01T23:28:37.075765+00:00",
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+  "at": "2027-01-02T00:00:19.529471+00:00",
+  "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
   "jobs": 0,
   "ok": false
  },
  "ats:Netflix": {
-  "at": "2027-01-01T23:28:03.143473+00:00",
+  "at": "2027-01-01T23:59:15.789088+00:00",
   "error": null,
   "jobs": 7,
   "ok": true
@@ -492,19 +498,19 @@
   "ok": true
  },
  "ats:ON Semiconductor": {
-  "at": "2027-01-01T23:28:03.143600+00:00",
+  "at": "2027-01-01T23:59:15.789224+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Okta": {
-  "at": "2027-01-01T23:28:03.143555+00:00",
+  "at": "2027-01-01T23:59:15.789179+00:00",
   "error": null,
   "jobs": 306,
   "ok": true
  },
  "ats:Oracle": {
-  "at": "2027-01-01T23:27:55.101655+00:00",
+  "at": "2027-01-01T23:59:15.498276+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -522,7 +528,7 @@
   "ok": true
  },
  "ats:Palantir": {
-  "at": "2027-01-01T23:28:03.143580+00:00",
+  "at": "2027-01-01T23:59:15.789197+00:00",
   "error": null,
   "jobs": 315,
   "ok": true
@@ -552,19 +558,19 @@
   "ok": true
  },
  "ats:Qualcomm": {
-  "at": "2027-01-01T23:28:03.143436+00:00",
+  "at": "2027-01-01T23:59:15.789035+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
  },
  "ats:Red Bull": {
-  "at": "2027-01-01T23:28:03.143619+00:00",
+  "at": "2027-01-01T23:59:15.789242+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
  },
  "ats:Renesas Electronics": {
-  "at": "2027-01-01T23:28:03.486669+00:00",
+  "at": "2027-01-01T23:59:15.789282+00:00",
   "error": null,
   "jobs": 100,
   "ok": true
@@ -594,25 +600,25 @@
   "ok": true
  },
  "ats:Samsara": {
-  "at": "2027-01-01T23:27:55.101631+00:00",
+  "at": "2027-01-01T23:59:08.451046+00:00",
   "error": null,
-  "jobs": 309,
+  "jobs": 310,
   "ok": true
  },
  "ats:Samsung Semiconductor": {
-  "at": "2027-01-01T23:28:03.143586+00:00",
+  "at": "2027-01-01T23:59:15.789212+00:00",
   "error": null,
   "jobs": 65,
   "ok": true
  },
  "ats:ServiceNow": {
-  "at": "2027-01-01T23:28:03.486661+00:00",
+  "at": "2027-01-01T23:59:15.789277+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Sherwin-Williams": {
-  "at": "2027-01-01T23:28:03.143632+00:00",
+  "at": "2027-01-01T23:59:15.789253+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -624,31 +630,31 @@
   "ok": true
  },
  "ats:Spotify": {
-  "at": "2027-01-01T23:28:03.143467+00:00",
+  "at": "2027-01-01T23:59:15.789081+00:00",
   "error": null,
   "jobs": 0,
   "ok": true
  },
  "ats:Starbucks": {
-  "at": "2027-01-01T23:28:03.486642+00:00",
+  "at": "2027-01-01T23:59:15.789272+00:00",
   "error": null,
   "jobs": 10,
   "ok": true
  },
  "ats:Stripe": {
-  "at": "2027-01-01T23:28:03.143494+00:00",
+  "at": "2027-01-01T23:59:15.789109+00:00",
   "error": null,
   "jobs": 716,
   "ok": true
  },
  "ats:Subaru of America": {
-  "at": "2027-01-01T23:27:50.095836+00:00",
+  "at": "2027-01-01T23:59:03.021067+00:00",
   "error": null,
   "jobs": 33,
   "ok": true
  },
  "ats:Sundt": {
-  "at": "2027-01-01T23:28:03.486678+00:00",
+  "at": "2027-01-01T23:59:15.789289+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -659,8 +665,14 @@
   "jobs": 20,
   "ok": true
  },
+ "ats:Target": {
+  "at": "2027-01-02T00:00:19.529487+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs",
+  "jobs": 0,
+  "ok": false
+ },
  "ats:Texas Instruments": {
-  "at": "2027-01-01T23:28:03.143594+00:00",
+  "at": "2027-01-01T23:59:15.789219+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -671,6 +683,12 @@
   "jobs": 20,
   "ok": true
  },
+ "ats:TransUnion": {
+  "at": "2027-01-02T00:00:19.529485+00:00",
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/TransUnion/jobs",
+  "jobs": 0,
+  "ok": false
+ },
  "ats:Truist": {
   "at": "2026-12-31T15:12:04.718852+00:00",
   "error": null,
@@ -678,7 +696,7 @@
   "ok": true
  },
  "ats:Twilio": {
-  "at": "2027-01-01T23:28:03.143548+00:00",
+  "at": "2027-01-01T23:59:15.789172+00:00",
   "error": null,
   "jobs": 111,
   "ok": true
@@ -690,13 +708,13 @@
   "ok": true
  },
  "ats:Uber": {
-  "at": "2027-01-01T23:28:03.143480+00:00",
+  "at": "2027-01-01T23:59:15.789094+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
  },
  "ats:Unilever": {
-  "at": "2027-01-01T23:28:37.075754+00:00",
+  "at": "2027-01-02T00:00:19.529439+00:00",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Early_Careers/jobs",
   "jobs": 0,
   "ok": false
@@ -708,7 +726,7 @@
   "ok": true
  },
  "ats:Vertiv": {
-  "at": "2027-01-01T23:28:03.143638+00:00",
+  "at": "2027-01-01T23:59:15.789258+00:00",
   "error": null,
   "jobs": 50,
   "ok": true
@@ -732,7 +750,7 @@
   "ok": true
  },
  "ats:Waymo": {
-  "at": "2027-01-01T23:27:50.095882+00:00",
+  "at": "2027-01-01T23:59:03.021099+00:00",
   "error": null,
   "jobs": 292,
   "ok": true
@@ -744,15 +762,15 @@
   "ok": true
  },
  "discover": {
-  "at": "2027-01-01T23:27:50.095644+00:00",
+  "at": "2027-01-01T23:59:01.511572+00:00",
   "error": null,
-  "jobs": 9568,
+  "jobs": 4877,
   "ok": true
  },
  "discover_summary": {
   "error": null,
-  "jobs": 9568,
-  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 40 this run, 0 errors",
+  "jobs": 4877,
+  "note": "probed 0 brands, 71 working feeds known (15 automotive), read 31 this run, 0 errors",
   "ok": true
  },
  "muse": {
@@ -762,7 +780,7 @@
   "ok": true
  },
  "simplify": {
-  "at": "2027-01-01T22:58:34.491368+00:00",
+  "at": "2027-01-01T23:59:15.789308+00:00",
   "error": null,
   "jobs": 5765,
   "ok": true

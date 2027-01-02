@@ -23,6 +23,7 @@
   "BMW Group",
   "BNY",
   "Bank of America",
+  "Barclays",
   "Bird",
   "BlackRock",
   "Boeing",
@@ -50,6 +51,7 @@
   "Datadog",
   "Dell Technologies",
   "Denso",
+  "Deutsche Bank",
   "Discord",
   "DoorDash",
   "Dropbox",
@@ -178,9 +180,9 @@
  ],
  "last_run": {
   "adzuna": 1798846066.4985466,
-  "ats": 1798846066.4985466,
+  "ats": 1798847940.9496727,
   "muse": 1798846066.4985466,
-  "simplify": 1798844299.7991037
+  "simplify": 1798847940.9496727
  },
  "workday_last": {
   "3M": 1798729683.833889,
@@ -193,6 +195,7 @@
   "AutoNation": 1798708595.417968,
   "Avis Budget Group": 1798729683.833889,
   "Bank of America": 1798729683.833889,
+  "Barclays": 1798847940.9496727,
   "BlackRock": 1798729683.833889,
   "Boeing": 1798729683.833889,
   "BorgWarner": 1798702384.1658273,
@@ -205,6 +208,7 @@
   "Coca-Cola": 1798729683.833889,
   "Cox Automotive": 1798694711.4551222,
   "Daimler Truck North America": 1798708595.417968,
+  "Deutsche Bank": 1798847940.9496727,
   "GE / GE Vernova": 1798729683.833889,
   "GE Aerospace": 1798729683.833889,
   "General Motors": 1798708595.417968,
@@ -222,6 +226,7 @@
   "Morgan Stanley": 1798729683.833889,
   "NAPA / Genuine Parts": 1798729683.833889,
   "NVIDIA": 1798729683.833889,
+  "NXP": 1798847940.9496727,
   "Nike": 1798729683.833889,
   "Nissan North America": 1798791621.7410161,
   "Oshkosh": 1798708595.417968,
