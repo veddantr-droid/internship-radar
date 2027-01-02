@@ -85,10 +85,12 @@
   "Intel",
   "JPMorgan Chase",
   "John Deere",
+  "Johnson & Johnson",
   "KLA",
   "Kodiak Robotics",
   "Lam Research",
   "Liquid Death",
+  "Lowe's",
   "Lucid Motors",
   "Lyft",
   "Magna",
@@ -188,10 +190,10 @@
   "e.l.f. Beauty"
  ],
  "last_run": {
-  "adzuna": 1798887004.0017824,
-  "ats": 1798890455.9819436,
-  "muse": 1798887004.0017824,
-  "simplify": 1798890455.9819436
+  "adzuna": 1798892271.8225515,
+  "ats": 1798892271.8225515,
+  "muse": 1798892271.8225515,
+  "simplify": 1798892271.8225515
  },
  "workday_last": {
   "3M": 1798729683.833889,
@@ -229,8 +231,10 @@
   "GlobalFoundries": 1798729683.833889,
   "Home Depot": 1798885018.4358988,
   "Intel": 1798729683.833889,
+  "Johnson & Johnson": 1798892271.8225515,
   "KLA": 1798729683.833889,
   "Lithia Motors": 1798711349.1572285,
+  "Lowe's": 1798892271.8225515,
   "Magna": 1798694711.4551222,
   "Marvell": 1798729683.833889,
   "Mastercard": 1798729683.833889,
